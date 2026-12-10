@@ -43,8 +43,9 @@ CC BY-SA 4.0 attribution. Scientific inputs retain their original terms.
 
 ## Scientific and execution limits
 
-- This is a source release, with independent-machine bootstrap and full numerical reproduction
-  still to be performed. No completed study or figure inventory is bundled as a reference result.
+- Automated release checks cover components and synthetic integration. Full native calculations
+  and independent-machine reproduction are outside those checks. No completed study or figure
+  inventory is bundled as a reference result.
 - GRACE raw downloads require Earthdata authentication and live provider availability. Pinned
   ancillary corrections support processing through May 2026; later downloads are not automatically
   supported scientific inputs. Full-resolution MSSA accuracy needs scientific assessment.

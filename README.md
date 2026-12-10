@@ -174,6 +174,13 @@ records the scope and omitted panels; incomplete rendering does not declare succ
 `pdfunite` is needed for the merged collection. Check PNG/PDF layouts, units/signs, dates,
 identities and sweep completeness before accepting the reproduction.
 
+## Version and citation
+
+The paper source snapshot is tagged `v4.0.0`; its GitHub Release supplies a source ZIP and SHA-256
+checksum. Archive that exact release with Zenodo and cite the resulting version-specific DOI.
+The tag fixes the code snapshot; external inputs and execution limits remain documented in the
+[reproduction report](docs/REPRODUCIBILITY.md). Later changes on `main` do not alter this tag.
+
 ## License
 
 Original code uses GNU GPL version 3; see [LICENSE](LICENSE). [NOTICE](NOTICE) records toolbox and
