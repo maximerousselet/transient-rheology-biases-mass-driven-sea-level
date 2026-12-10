@@ -288,7 +288,7 @@
     "python_scripts/reference_assumptions.py": "40181c1d7a4e963da3c75f2f6ed71002a3812847d60e5e461a469174c4d99c6c",
     "python_scripts/reference_model.py": "c205ebc33e64486a858b0252771d6e335556de843a13d0976fa9dda5c45a898b",
     "python_scripts/rheology_figures/__init__.py": "e77814788afdae285b2b0896c345e06350cae58b20c00feee59b1af7e6ef7a8c",
-    "python_scripts/rheology_figures/__main__.py": "c5bca2c07aa223498fe84a31972e63a4773ce8eee60227bbb3ce0ef0a5d17f1f",
+    "python_scripts/rheology_figures/__main__.py": "c86b1aa356d8bea29666aa883568716df235696707de91fdfcfcd5e98923bcf0",
     "python_scripts/rheology_figures/collection.py": "ae3460a8f1a30d7b5c06a14199ceb521ccc19b4e1fd5a87198531f5bbafd063a",
     "python_scripts/rheology_figures/constraints.py": "d2dd253c2d2552e8b8183bd93370db6b2043a1b3287bafd90fca547dc843748e",
     "python_scripts/rheology_figures/profiles.py": "84cd0e1036fa6a14a3226a543f5c5c5f98efabcef7418ee111ba0b372c071663",

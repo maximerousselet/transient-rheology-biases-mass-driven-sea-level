@@ -416,7 +416,7 @@ def main() -> None:
             dest="collection",
             help="Regenerate the complete private manuscript collection.",
         )
-    parser.add_argument("--study-name", default="intermediate")
+    parser.add_argument("--study-name", default="full")
     parser.add_argument("--reference-model", default="reference")
     parser.add_argument(
         "--collection-config", type=Path, default=Path(__file__).with_name("collection.json")
