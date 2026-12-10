@@ -1,0 +1,370 @@
+{
+  "schema": "load.study.recipe/v1",
+  "study": "coarse-load-example",
+  "collection": {
+    "path": "../alna-study/collection.json",
+    "sha256": "6162ee79564a00f67c4c448b2ab2af45a8f2fc9ebb92671b66f39f40364f4919",
+    "size_bytes": 40,
+    "role": "collection",
+    "citation": "W1 synthetic design fixture; not scientific evidence",
+    "transformations": []
+  },
+  "target_ids": "all",
+  "products": [
+    {
+      "selector": "csr_ddk5",
+      "source": {
+        "path": "inputs/csr_ddk5.nc",
+        "sha256": "ecccf80c937ad9fcfb706ab4021fd5ca3c4ddb3c1d90a06b840f44689e0f242c",
+        "size_bytes": 42,
+        "role": "contemporary",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      },
+      "producer_record": {
+        "path": "inputs/csr_ddk5-producer.json",
+        "sha256": "8106f39f37a27139669b46003c9ad624f543901a551b73ea24a0b46d9c7035b2",
+        "size_bytes": 45,
+        "role": "producer_record",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      },
+      "ewh_reference": {
+        "source": {
+          "path": "inputs/source-ewh.nc",
+          "sha256": "0d79ac98bd0c9224ec3f15e7634870182c4448ea2da992d734d68ca710e6abc8",
+          "size_bytes": 43,
+          "role": "ewh_reference",
+          "citation": "W1 synthetic design fixture; not scientific evidence",
+          "transformations": []
+        },
+        "variable": "load_potential",
+        "earth_radius_m": 6371000.0,
+        "earth_density_kg_m3": 5517.0,
+        "water_density_kg_m3": 1000.0,
+        "reference_frame": "CF"
+      },
+      "declarations": {
+        "path": "inputs/csr_ddk5-declarations.json",
+        "sha256": "56b96ba1bac24634296c92c34c5d10ad8300a52fb5309d851edfd800c508fad1",
+        "size_bytes": 42,
+        "role": "declarations",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      }
+    },
+    {
+      "selector": "gfz_ddk5",
+      "source": {
+        "path": "inputs/gfz_ddk5.nc",
+        "sha256": "ecccf80c937ad9fcfb706ab4021fd5ca3c4ddb3c1d90a06b840f44689e0f242c",
+        "size_bytes": 42,
+        "role": "contemporary",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      },
+      "producer_record": {
+        "path": "inputs/gfz_ddk5-producer.json",
+        "sha256": "8106f39f37a27139669b46003c9ad624f543901a551b73ea24a0b46d9c7035b2",
+        "size_bytes": 45,
+        "role": "producer_record",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      },
+      "ewh_reference": {
+        "source": {
+          "path": "inputs/source-ewh.nc",
+          "sha256": "0d79ac98bd0c9224ec3f15e7634870182c4448ea2da992d734d68ca710e6abc8",
+          "size_bytes": 43,
+          "role": "ewh_reference",
+          "citation": "W1 synthetic design fixture; not scientific evidence",
+          "transformations": []
+        },
+        "variable": "load_potential",
+        "earth_radius_m": 6371000.0,
+        "earth_density_kg_m3": 5517.0,
+        "water_density_kg_m3": 1000.0,
+        "reference_frame": "CF"
+      },
+      "declarations": {
+        "path": "inputs/gfz_ddk5-declarations.json",
+        "sha256": "56b96ba1bac24634296c92c34c5d10ad8300a52fb5309d851edfd800c508fad1",
+        "size_bytes": 42,
+        "role": "declarations",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      }
+    },
+    {
+      "selector": "jpl_ddk5",
+      "source": {
+        "path": "inputs/jpl_ddk5.nc",
+        "sha256": "ecccf80c937ad9fcfb706ab4021fd5ca3c4ddb3c1d90a06b840f44689e0f242c",
+        "size_bytes": 42,
+        "role": "contemporary",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      },
+      "producer_record": {
+        "path": "inputs/jpl_ddk5-producer.json",
+        "sha256": "8106f39f37a27139669b46003c9ad624f543901a551b73ea24a0b46d9c7035b2",
+        "size_bytes": 45,
+        "role": "producer_record",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      },
+      "ewh_reference": {
+        "source": {
+          "path": "inputs/source-ewh.nc",
+          "sha256": "0d79ac98bd0c9224ec3f15e7634870182c4448ea2da992d734d68ca710e6abc8",
+          "size_bytes": 43,
+          "role": "ewh_reference",
+          "citation": "W1 synthetic design fixture; not scientific evidence",
+          "transformations": []
+        },
+        "variable": "load_potential",
+        "earth_radius_m": 6371000.0,
+        "earth_density_kg_m3": 5517.0,
+        "water_density_kg_m3": 1000.0,
+        "reference_frame": "CF"
+      },
+      "declarations": {
+        "path": "inputs/jpl_ddk5-declarations.json",
+        "sha256": "56b96ba1bac24634296c92c34c5d10ad8300a52fb5309d851edfd800c508fad1",
+        "size_bytes": 42,
+        "role": "declarations",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      }
+    },
+    {
+      "selector": "itsg_ddk5",
+      "source": {
+        "path": "inputs/itsg_ddk5.nc",
+        "sha256": "ecccf80c937ad9fcfb706ab4021fd5ca3c4ddb3c1d90a06b840f44689e0f242c",
+        "size_bytes": 42,
+        "role": "contemporary",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      },
+      "producer_record": {
+        "path": "inputs/itsg_ddk5-producer.json",
+        "sha256": "8106f39f37a27139669b46003c9ad624f543901a551b73ea24a0b46d9c7035b2",
+        "size_bytes": 45,
+        "role": "producer_record",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      },
+      "ewh_reference": {
+        "source": {
+          "path": "inputs/source-ewh.nc",
+          "sha256": "0d79ac98bd0c9224ec3f15e7634870182c4448ea2da992d734d68ca710e6abc8",
+          "size_bytes": 43,
+          "role": "ewh_reference",
+          "citation": "W1 synthetic design fixture; not scientific evidence",
+          "transformations": []
+        },
+        "variable": "load_potential",
+        "earth_radius_m": 6371000.0,
+        "earth_density_kg_m3": 5517.0,
+        "water_density_kg_m3": 1000.0,
+        "reference_frame": "CF"
+      },
+      "declarations": {
+        "path": "inputs/itsg_ddk5-declarations.json",
+        "sha256": "56b96ba1bac24634296c92c34c5d10ad8300a52fb5309d851edfd800c508fad1",
+        "size_bytes": 42,
+        "role": "declarations",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      }
+    },
+    {
+      "selector": "filled_mssa",
+      "source": {
+        "path": "inputs/filled_mssa.nc",
+        "sha256": "ecccf80c937ad9fcfb706ab4021fd5ca3c4ddb3c1d90a06b840f44689e0f242c",
+        "size_bytes": 42,
+        "role": "contemporary",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      },
+      "producer_record": {
+        "path": "inputs/filled_mssa-producer.json",
+        "sha256": "8106f39f37a27139669b46003c9ad624f543901a551b73ea24a0b46d9c7035b2",
+        "size_bytes": 45,
+        "role": "producer_record",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      },
+      "ewh_reference": {
+        "source": {
+          "path": "inputs/source-ewh.nc",
+          "sha256": "0d79ac98bd0c9224ec3f15e7634870182c4448ea2da992d734d68ca710e6abc8",
+          "size_bytes": 43,
+          "role": "ewh_reference",
+          "citation": "W1 synthetic design fixture; not scientific evidence",
+          "transformations": []
+        },
+        "variable": "load_potential",
+        "earth_radius_m": 6371000.0,
+        "earth_density_kg_m3": 5517.0,
+        "water_density_kg_m3": 1000.0,
+        "reference_frame": "CF"
+      },
+      "declarations": {
+        "path": "inputs/filled_mssa-declarations.json",
+        "sha256": "56b96ba1bac24634296c92c34c5d10ad8300a52fb5309d851edfd800c508fad1",
+        "size_bytes": 42,
+        "role": "declarations",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      }
+    }
+  ],
+  "product_modes": [
+    {
+      "product": "csr_ddk5",
+      "mode": "trend"
+    },
+    {
+      "product": "gfz_ddk5",
+      "mode": "trend"
+    },
+    {
+      "product": "jpl_ddk5",
+      "mode": "trend"
+    },
+    {
+      "product": "itsg_ddk5",
+      "mode": "trend"
+    },
+    {
+      "product": "filled_mssa",
+      "mode": "trend"
+    },
+    {
+      "product": "filled_mssa",
+      "mode": "monthly"
+    }
+  ],
+  "frederikse": [
+    "min",
+    "mean",
+    "max"
+  ],
+  "lia": [
+    {
+      "name": "off",
+      "enabled": false,
+      "start_year": null,
+      "end_year": null,
+      "amplitude_mm": 0.0
+    },
+    {
+      "name": "synthetic-on",
+      "enabled": true,
+      "start_year": 1500.0,
+      "end_year": 1850.0,
+      "amplitude_mm": -1.0
+    }
+  ],
+  "time": {
+    "time_step_seconds": 2629800.0,
+    "plateau_start_year": -500.0,
+    "bridge_years": 50.0,
+    "pole_prehistory": "hold_first"
+  },
+  "spatial": {
+    "harmonic_limit": 8,
+    "quadrature_latitudes": [
+      80.0,
+      60.0,
+      40.0,
+      20.0,
+      0.0,
+      -20.0,
+      -40.0,
+      -60.0,
+      -80.0
+    ],
+    "quadrature_longitudes": [
+      -170.0,
+      -150.0,
+      -130.0,
+      -110.0,
+      -90.0,
+      -70.0,
+      -50.0,
+      -30.0,
+      -10.0,
+      10.0,
+      30.0,
+      50.0,
+      70.0,
+      90.0,
+      110.0,
+      130.0,
+      150.0,
+      170.0
+    ],
+    "conditioning_relative_error_budget": 0.01,
+    "threshold_mm_per_year": 12.0
+  },
+  "convention": {
+    "reference_frame": "ALNA isomorphic (zero external degree-one potential)",
+    "mass_convention": "preserve",
+    "normalization": "4pi",
+    "condon_shortley_phase": false,
+    "longitude_direction": "east"
+  },
+  "normalization": {
+    "tolerance_mm_per_year": 0.001,
+    "max_trials": 3,
+    "stagnation_trials": 5
+  },
+  "initial_normalization": 1.0,
+  "sources": {
+    "frederikse_csv": {
+      "path": "inputs/frederikse_csv.dat",
+      "sha256": "8f1797ba12b255f40fc1a74ae6bdb72060da43f3cace889fef0e5e10920ebfaf",
+      "size_bytes": 44,
+      "role": "frederikse_csv",
+      "citation": "W1 synthetic design fixture; not scientific evidence",
+      "transformations": []
+    },
+    "pole_c01": {
+      "path": "inputs/pole_c01.dat",
+      "sha256": "77ca95402b62572bf05d7c146300d9ab6b60afaa54301a2aba2ac399deb241ba",
+      "size_bytes": 38,
+      "role": "pole_c01",
+      "citation": "W1 synthetic design fixture; not scientific evidence",
+      "transformations": []
+    },
+    "spatial_geometry": {
+      "path": "inputs/spatial_geometry.dat",
+      "sha256": "278ad385114d6dcfb5ce4c42d24429176fbd608a4c6f43b02e57570b7941313b",
+      "size_bytes": 46,
+      "role": "spatial_geometry",
+      "citation": "W1 synthetic design fixture; not scientific evidence",
+      "transformations": []
+    },
+    "ddk5_kernel": {
+      "path": "inputs/ddk5_kernel.dat",
+      "sha256": "5361b99827f93f8e3a160205ed4cc20bda096b705264f90d547d7f12e3715dbd",
+      "size_bytes": 41,
+      "role": "ddk5_kernel",
+      "citation": "W1 synthetic design fixture; not scientific evidence",
+      "transformations": []
+    },
+    "ddk7_kernel": {
+      "path": "inputs/ddk7_kernel.dat",
+      "sha256": "598adc8227692e2799e541ab8646e14d1baae171e0212a37b870179ed27ee6c8",
+      "size_bytes": 41,
+      "role": "ddk7_kernel",
+      "citation": "W1 synthetic design fixture; not scientific evidence",
+      "transformations": []
+    }
+  },
+  "history_method": "percentile"
+}

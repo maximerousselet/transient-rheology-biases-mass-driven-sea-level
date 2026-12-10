@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.workspace.tests.mandatory]
+files = ["tests.py", "tests_configuration.py", "tests_signal.py", "tests_execution.py", "tests_frozen_execution.py"]
+
+[tool.workspace.tests.scientific]
+files = []
+
+[tool.workspace.tests.figures]
+files = []
+
+[tool.workspace.validation]
+requires = []

@@ -1,0 +1,167 @@
+# 2026-11-24: orbit_animation consumes existing local Simone; no third-party pin changes.
+# Originally resolved with Python 3.12.3 on Linux, 2026-11-08.
+# 2026-11-19: all existing pins install and pass pip check with managed Python 3.12.1.
+# Local editable libraries are registered in ../requirements.txt.
+# 2026-11-09: load_models and scientific_figures reuse existing NumPy, Xarray,
+# Matplotlib, and Cartopy pins; no new third-party dependency or version changes.
+# 2026-11-09: approved NetCDF4/HDF5 GIA reader and its cftime dependency for pyGFOToolbox.
+# 2026-11-11: load_models adds the existing local symbolic_base_models signal dependency.
+# 2026-11-11: load_models optional toolbox extra reuses installed pyGFOToolbox; no pin changes.
+# No third-party pins changed.
+# PyGMT remains pinned for --gmt; snapshot validation allows this optional binding to be absent.
+cftime==1.6.6.1
+netCDF4==1.7.5.1.post1
+annotated-types==0.8.0
+astroid==4.3.4
+asttokens==3.0.2
+black==26.10.1
+click==8.5.1
+comm==0.2.3
+contourpy==1.4.0
+cycler==0.12.1
+debugpy==1.8.22
+dill==0.4.1
+executing==2.3.0
+fonttools==4.68.0
+iniconfig==2.3.1
+ipykernel==7.4.0
+ipython==9.18.1
+ipython_pygments_lexers==1.1.1
+isort==9.0.2
+jedi==0.20.1
+jupyter_client==8.10.0
+jupyter_core==5.9.1
+kiwisolver==1.5.1
+matplotlib==3.11.2
+matplotlib-inline==0.2.2
+mccabe==0.7.0
+mpmath==1.3.0
+mypy_extensions==1.2.0
+nest-asyncio2==1.7.4
+nodeenv==1.12.0
+# geodynamic_fields 0.1.0 adopts NumPy at the existing approved workspace pin.
+# mantle_convection reuses the approved NumPy and SciPy pins for sparse reference backends.
+numpy==2.5.4
+packaging==26.3
+pandas==3.1.1
+parso==0.8.7
+pathspec==1.1.1
+pexpect==4.9.0
+pillow==13.0.0
+pip==26.3
+platformdirs==4.14.5
+pluggy==1.7.0
+prompt_toolkit==3.0.53
+psutil==7.2.2
+ptyprocess==0.7.0
+pure_eval==0.2.4
+pydantic==2.14.3
+pydantic_core==2.50.4
+Pygments==2.21.0
+pylint==4.1.3
+pyparsing==3.3.3
+pyright==1.1.414
+pytest==9.2.0
+python-dateutil==4.0.0
+pytokens==0.4.1
+pyzmq==27.3.0
+scipy==1.18.1
+setuptools==84.2.1
+stack-data==0.6.3
+sympy==1.14.0
+tomlkit==0.15.2
+tornado==6.6
+tqdm==4.70.1
+traitlets==5.16.1
+typing-inspection==0.4.5
+typing_extensions==4.16.0
+tzdata==2026.6
+wcwidth==0.9.4
+wheel==0.48.0
+
+# Approved legacy pyGFOToolbox dependencies; existing workspace pins retained.
+astropy-iers-data==0.2026.11.9.0.35.9
+astropy==8.0.2
+attrs==26.1.0
+bokeh==3.10.2
+boule==0.7.0
+Cartopy==0.26.0
+certifi==2026.10.23
+charset-normalizer==3.5.2
+cloudpickle==3.1.2
+colorcet==3.2.1
+geopandas==1.2.0
+geoviews==1.16.0
+holoviews==1.23.2
+idna==3.20
+Jinja2==3.1.6
+joblib==1.6.0
+linkify-it-py==2.2.0
+llvmlite==0.50.0
+markdown-it-py==4.2.0
+Markdown==3.11.3
+MarkupSafe==3.0.4
+mdit-py-plugins==0.6.1
+mdurl==0.1.2
+multiprocess==0.70.19
+narwhals==2.28.0
+nh3==0.3.7
+numba==0.68.1
+panel-material-ui==0.16.7
+panel==1.10.0
+param==2.4.2
+pathos==0.3.5
+podaac-data-subscriber==1.13.0
+pooch==1.9.0
+pox==0.3.7
+ppft==1.7.8
+pyerfa==2.0.1.5
+pygmt==0.19.0
+# Approved layout patch: scripts/patch_pymssa.py; base source remains pinned below.
+pymssa @ git+https://github.com/LMGauer/pymssa.git@0e70e6f7095dd04f5cd4329654826ff7595f5c0d
+pyogrio==0.13.0
+pyproj==3.8.0
+pyshp==3.1.7
+pyshtools==4.14.1
+pyviz_comms==3.0.6
+PyYAML==6.0.3
+requests==2.34.2
+scikit-learn==1.9.1
+shapely==2.2.0
+tenacity==8.5.0
+threadpoolctl==3.8.0
+toolz==1.2.0
+urllib3==2.8.0
+xarray==2026.9.0
+xyzservices==2026.9.1
+# 2026-11-23: Simone reuses scientific pins and symbolic_base_models.
+# Approved optional Plotly visualization is excluded from runtime-only requirements.
+plotly==7.1.0
+# 2026-11-24: approved ManimGL rendering extra; existing workspace pins retained.
+manimgl @ git+https://github.com/3b1b/manim.git@c5e23d93659d604ff495ffe300bf7d4ef890e538
+ManimPango==0.7.1
+svgelements==1.9.6
+addict==2.4.0
+appdirs==1.4.4
+colour==0.1.5
+diskcache==5.6.3
+isosurfaces==0.1.2
+mapbox_earcut==2.1.0
+moderngl==5.13.0
+glcontext==3.1.0
+moderngl-window==3.1.1
+pyglm==2.8.4
+pyglet==2.1.19
+pydub==0.25.1
+PyOpenGL==3.1.10
+pyperclip==1.11.0
+rich==15.0.0
+screeninfo==0.8.1
+skia-pathops==0.9.2
+validators==0.36.0
+# ManimPango 0.7.1 source-build prerequisite (declared Cython >=3.0.2,<3.1).
+Cython==3.0.12
+# Audited ManimGL imports trimesh unconditionally but omits it from install_requires.
+trimesh==5.2.2
+# Its surface module also imports pywavefront unconditionally.
+PyWavefront==1.3.3

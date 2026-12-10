@@ -1,0 +1,35 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "scientific_figures"
+version = "0.0.1"
+description = "Reusable scientific figures and geographic EWH trend maps."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["numpy", "xarray", "matplotlib", "Cartopy", "scipy", "pandas"]
+
+[tool.setuptools]
+include-package-data = false
+package-dir = {"" = "."}
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["scientific_figures", "scientific_figures.*"]
+namespaces = false
+
+[tool.workspace.tests.mandatory]
+files = ["tests_rheology.py"]
+
+[tool.workspace.tests.scientific]
+files = []
+
+[tool.workspace.tests.figures]
+files = []
+
+[tool.setuptools.package-data]
+scientific_figures = ["ewh_rgb.txt", "data/cartopy/**/*"]
+
+[tool.workspace.validation]
+requires = []

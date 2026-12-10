@@ -1,0 +1,21 @@
+{
+  "schema": "study.execution/v1",
+  "backend": "slurm",
+  "workers": 1,
+  "max_running": 2,
+  "account": "example-account",
+  "partition": "example-partition",
+  "walltime": "01:00:00",
+  "memory": "4G",
+  "cpus_per_task": 1,
+  "python_module": "python/3.12",
+  "dry_run": true,
+  "export_script": null,
+  "wait": false,
+  "measure_resources": true,
+  "batches": {
+    "harmonic_width": 256,
+    "frequency_width": 512,
+    "time_width": 64
+  }
+}

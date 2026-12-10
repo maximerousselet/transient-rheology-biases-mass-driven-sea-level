@@ -1,0 +1,37 @@
+[
+  {
+    "file": "global_basin_timeseries.csv",
+    "role": "frederikse_csv",
+    "original_path": "https://zenodo.org/records/3862995#global_basin_timeseries.csv",
+    "sha256": "847b9859aa7743e1100477fbeffd1042cb875eb223d5428a7d1df76f0072f8e1",
+    "size_bytes": 67125
+  },
+  {
+    "file": "global_basin_timeseries.xlsx",
+    "role": "frederikse_spreadsheet",
+    "original_path": "https://zenodo.org/records/3862995#global_basin_timeseries.xlsx",
+    "sha256": "27964ba544cb92742919ed99483c83219ed8eeb3c3e748d7b8bb683ab763cc05",
+    "size_bytes": 271196
+  },
+  {
+    "file": "README",
+    "role": "frederikse_attribution",
+    "original_path": "https://zenodo.org/records/3862995#README",
+    "sha256": "f149a970eae9999555a39e02ebb593f467bf37f05259df1cd32fb442b6643f18",
+    "size_bytes": 2197
+  },
+  {
+    "file": "EOP_C01_IAU2000_1900-now.txt",
+    "role": "pole_c01",
+    "original_path": "https://hpiers.obspm.fr/iers/eop/eopc01/",
+    "sha256": "a44834a9a328311257c09253b951bff37e493a2eaf59d94c19a580014761394e",
+    "size_bytes": 314666
+  },
+  {
+    "file": "GMSL_ensembles.nc",
+    "role": "frederikse_ensemble",
+    "original_path": "https://zenodo.org/records/3862995#GMSL_ensembles.nc",
+    "sha256": "3597918a7a39ea27bf3d88fbf159f94b47399e60e8bb58fb2efd5ea2ecbdf46c",
+    "size_bytes": 4355070
+  }
+]

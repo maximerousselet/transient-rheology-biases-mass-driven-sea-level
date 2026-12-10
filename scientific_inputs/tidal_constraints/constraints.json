@@ -1,0 +1,26 @@
+[
+  {
+    "label": "Mf",
+    "period_years": 0.037399041752224506,
+    "real": -16,
+    "imaginary": 3,
+    "sigma_real": 6,
+    "sigma_imaginary": 4
+  },
+  {
+    "label": "Mm",
+    "period_years": 0.0754277891854894,
+    "real": -12,
+    "imaginary": 2,
+    "sigma_real": 9,
+    "sigma_imaginary": 6
+  },
+  {
+    "label": "Chandler (F&C)",
+    "period_years": 1.1874058863791923,
+    "real": -25,
+    "imaginary": 11,
+    "sigma_real": 6,
+    "sigma_imaginary": 6
+  }
+]

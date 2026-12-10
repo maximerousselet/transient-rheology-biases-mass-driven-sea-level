@@ -1,0 +1,40 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "load_models"
+version = "0.0.1"
+description = "Time trends of time-dependent surface load models."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = ["numpy", "xarray", "symbolic_base_models"]
+
+[project.scripts]
+load-models = "load_models.cli:main"
+
+[project.optional-dependencies]
+toolbox = ["pyGFOToolbox"]
+
+[tool.setuptools]
+package-dir = {"" = "."}
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["load_models", "load_models.*"]
+namespaces = false
+
+[tool.setuptools.package-data]
+load_models = ["data/*"]
+
+[tool.workspace.tests.mandatory]
+files = ["tests.py", "tests_contracts.py", "tests_harmonics.py", "tests_histories.py", "tests_history_uncertainty.py", "tests_love_numbers.py", "tests_responses.py", "tests_pole_tide.py", "tests_degree_one.py", "tests_pipeline.py", "tests_products.py", "tests_io_refactor.py", "tests_worker_inputs.py", "tests_acceptance.py", "tests_preparation.py", "tests_studies.py", "tests_group_execution.py", "tests_pipeline_design.py", "tests_intermediates.py", "tests_workflow_revisions.py", "tests_comparison.py", "tests_ocean_trends.py", "tests_continental.py"]
+
+[tool.workspace.tests.scientific]
+files = ["tests_ddk_scientific.py", "tests_acceptance_scientific.py", "tests_study_pipeline_scientific.py"]
+
+[tool.workspace.tests.figures]
+files = []
+
+[tool.workspace.validation]
+requires = ["symbolic_base_models", "alna", "pygfotoolbox"]

@@ -1,0 +1,111 @@
+{
+  "schema": "alna.study.recipe/v1",
+  "study": "coarse-w3",
+  "profiles": {
+    "elastic": {
+      "path": "../solid_earth_model_profile_descriptions/elastic/PREM.json",
+      "sha256": "4274fa229a12f98ee698811d7062704d722f504b1f6932adb8db29e7a6ca0a7c",
+      "size_bytes": 4041,
+      "role": "elastic profile",
+      "citation": "ALNA shipped profile",
+      "transformations": []
+    },
+    "viscous": {
+      "path": "../solid_earth_model_profile_descriptions/viscous/VM7.json",
+      "sha256": "5353572affb60c859aa33e9500fda13b3525fcb5ff892822066aff2ff4f3604b",
+      "size_bytes": 1123,
+      "role": "viscous profile",
+      "citation": "ALNA shipped profile",
+      "transformations": []
+    },
+    "transient": {
+      "path": "../solid_earth_model_profile_descriptions/transient/unif_asth_non_asth.json",
+      "sha256": "b127b7c9554fe46e19c34ff66b3395ff7319d6dbacbc8399f5a4296a4f11333b",
+      "size_bytes": 1009,
+      "role": "transient profile",
+      "citation": "ALNA shipped profile",
+      "transformations": []
+    },
+    "attenuation": {
+      "path": "../solid_earth_model_profile_descriptions/attenuation/Resovsky.json",
+      "sha256": "7f5a05af175cbda7de6a1c756ccd4e598fbe4fb15b2199b5f32226442e4f1831",
+      "size_bytes": 918,
+      "role": "attenuation profile",
+      "citation": "ALNA shipped profile",
+      "transformations": []
+    }
+  },
+  "model": {
+    "radius_unit_m": 6371000.0,
+    "optional_crust_values": false,
+    "structure": {
+      "dynamic_term": false,
+      "i_layer_icb": null,
+      "i_layer_cmb": null
+    }
+  },
+  "integration": {
+    "minimal_radius_m": 1000.0,
+    "high_degrees_radius_sensibility": 0.0001,
+    "minimal_layer_radius_factor": 1.0,
+    "atol": 1e-12,
+    "rtol": 1e-08,
+    "compute_tides": false,
+    "compute_partials": false
+  },
+  "periods_years": {
+    "1": [
+      0.01,
+      10000.0
+    ],
+    "2": [
+      0.01,
+      10000.0
+    ],
+    "3": [
+      0.01,
+      10000.0
+    ],
+    "4": [
+      0.01,
+      10000.0
+    ],
+    "5": [
+      0.01,
+      10000.0
+    ],
+    "6": [
+      0.01,
+      10000.0
+    ],
+    "7": [
+      0.01,
+      10000.0
+    ],
+    "8": [
+      0.01,
+      10000.0
+    ]
+  },
+  "rheologies": [
+    {
+      "name": "maxwell",
+      "components": {
+        "viscous_component": true,
+        "transient_component": false
+      },
+      "parameters": [],
+      "elastic_reference": "elastic",
+      "profiles": null,
+      "model": null
+    }
+  ],
+  "elastic_references": [
+    {
+      "name": "elastic",
+      "parameters": [],
+      "profiles": null,
+      "model": null
+    }
+  ]
+}

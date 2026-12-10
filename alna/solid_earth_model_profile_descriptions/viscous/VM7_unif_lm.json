@@ -1,0 +1,37 @@
+{
+    "layer_names": [
+        "LOWER-MANTLE",
+        "UPPER-MANTLE",
+        "MANTLE-ASTHENOSPHERE",
+        "MANTLE-LITHOSPHERE",
+        "CRUST"
+    ],
+    "r_limits": [
+        3480000.0,
+        5701000.0,
+        6071000.0,
+        6271000.0,
+        6346600.0,
+        6371000.0
+    ],
+    "optional_crust_values": null,
+    "polynomials": {
+        "\\eta_m": [
+            [
+                1e22
+            ],
+            [
+                4.5e20
+            ],
+            [
+                3e19
+            ],
+            [
+                1e22
+            ],
+            [
+                "inf"
+            ]
+        ]
+    }
+}

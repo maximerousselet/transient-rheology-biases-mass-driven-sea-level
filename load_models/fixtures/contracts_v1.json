@@ -1,0 +1,45 @@
+{
+  "schema_version": 1,
+  "harmonics": {
+    "limit": 2,
+    "cs": ["C", "S"],
+    "nonzero": [["C", 1, 0, 2.0], ["C", 1, 1, -3.0], ["S", 1, 1, 4.0]],
+    "units": "mm",
+    "normalization": "4pi",
+    "condon_shortley_phase": false
+  },
+  "phase": {
+    "sample_count": 9,
+    "positive_bin": 1,
+    "response_real": 0.5,
+    "response_imag": -0.5,
+    "expected_cosine": 0.5,
+    "expected_sine": 0.5
+  },
+  "ragged_response": {
+    "degree": [1, 2, 4],
+    "periods_years": [[1.0, 10000.0], [0.01, 10000.0], [1.0, 100.0]],
+    "reject_period_years": 1000.0,
+    "reject_target_degree": 3,
+    "reason": "Degree 4 does not bracket the period even though the global range does."
+  },
+  "degree_one": {
+    "unknowns": ["C10", "C11", "S11", "ocean_uniform"],
+    "solution_real": [2.0, -3.0, 4.0, 5.0],
+    "solution_imag": [-1.0, 2.0, 0.5, -2.0],
+    "latitude_degrees": [-60.0, -20.0, 20.0, 60.0],
+    "longitude_degrees": [-135.0, -45.0, 45.0, 135.0],
+    "density_ratio": 0.18135291984040623,
+    "h1_real": -0.28579823912232294,
+    "h1_imag": -0.01,
+    "k1_real": 0.0,
+    "k1_imag": 0.0
+  },
+  "normalization": {
+    "target_mm_per_year": 1.5,
+    "initial_denominator": 1.0,
+    "processed_numerator": 3.0,
+    "expected_next_denominator": 2.0,
+    "expected_next_trend_mm_per_year": 1.5
+  }
+}

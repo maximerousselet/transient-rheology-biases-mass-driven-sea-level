@@ -1,0 +1,8 @@
+{
+  "interval": 1.0,
+  "workers": 4,
+  "pipeline": "mssa",
+  "months": null,
+  "output": null,
+  "without_gia": false
+}

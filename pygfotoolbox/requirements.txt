@@ -1,0 +1,18 @@
+Cartopy
+geopandas
+geoviews
+holoviews
+matplotlib
+netCDF4
+numpy
+pandas
+panel
+pathos
+platformdirs
+podaac-data-subscriber
+pymssa @ git+https://github.com/LMGauer/pymssa.git@0e70e6f7095dd04f5cd4329654826ff7595f5c0d
+pyshtools
+scikit-learn
+setuptools
+tqdm
+xarray

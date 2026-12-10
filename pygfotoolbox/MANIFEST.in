@@ -1,0 +1,3 @@
+include pyGFOToolbox/VERSION
+include pyGFOToolbox/resources.tsv
+include pyGFOToolbox/resource_archive.tsv

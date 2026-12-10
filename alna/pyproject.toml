@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[tool.workspace.tests.mandatory]
+files = ["tests_load_study_design.py", "tests_rheological_formulas.py", "tests_studies.py", "tests_study_io.py", "tests_tidal_comparison.py", "tests_tidal_constraints.py"]
+
+[tool.workspace.tests.scientific]
+files = ["tests_studies_scientific.py"]
+args = ["--account", ""]
+
+[tool.workspace.tests.figures]
+files = []
+
+[tool.workspace.validation]
+requires = ["symbolic_base_models"]

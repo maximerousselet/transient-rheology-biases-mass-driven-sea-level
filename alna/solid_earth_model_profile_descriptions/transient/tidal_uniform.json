@@ -1,0 +1,11 @@
+{
+  "layer_names": ["TIDAL-MANTLE", "CRUST"],
+  "r_limits": [3480000.0, 6346600.0, 6371000.0],
+  "optional_crust_values": null,
+  "polynomials": {
+    "\\alpha": [[0.26], [1.0]],
+    "\\omega_{m-inf}": [[0.000309], [0.000309]],
+    "\\Delta": [[0.0], [0.0]],
+    "\\tau_h": [[0.0], [0.0]]
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "study.execution/v1",
+  "backend": "serial",
+  "workers": 1,
+  "max_running": null,
+  "account": null,
+  "partition": null,
+  "walltime": null,
+  "memory": null,
+  "cpus_per_task": 1,
+  "python_module": null,
+  "dry_run": true,
+  "export_script": null,
+  "wait": true,
+  "measure_resources": true,
+  "batches": {
+    "harmonic_width": 256,
+    "frequency_width": 512,
+    "time_width": 64
+  }
+}

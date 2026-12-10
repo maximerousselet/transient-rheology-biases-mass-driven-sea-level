@@ -1,0 +1,31 @@
+{
+  "alpha": 0.26,
+  "attenuation": "PREM",
+  "period_count": 80,
+  "period_min_years": 0.01,
+  "period_max_years": 100.0,
+  "parameters": {
+    "model": {
+      "component_parameters": {
+        "viscous_component": false,
+        "transient_component": true,
+        "use_adimensionalization_tau_0": false
+      },
+      "optional_crust_values": true,
+      "radius_unit": 6371000.0,
+      "structure_parameters": {
+        "dynamic_term": true,
+        "i_layer_icb": null,
+        "i_layer_cmb": null
+      }
+    },
+    "integration_parameters": {
+      "high_degrees_radius_sensibility": 0.0001,
+      "minimal_radius": 1000.0,
+      "minimal_layer_radius_factor": 1.0,
+      "atol": 1e-14,
+      "rtol": 1e-10
+    },
+    "compute_partials": true
+  }
+}

@@ -1,0 +1,22 @@
+{
+    "layer_names": [
+        "MANTLE",
+        "CRUST"
+    ],
+    "r_limits": [
+        3480000.0,
+        6271000.0,
+        6371000.0
+    ],
+    "optional_crust_values": null,
+    "polynomials": {
+        "Q_\\mu": [
+            [
+                312
+            ],
+            [
+                600
+            ]
+        ]
+    }
+}

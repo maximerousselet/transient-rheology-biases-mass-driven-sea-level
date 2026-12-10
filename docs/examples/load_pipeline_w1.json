@@ -1,0 +1,1916 @@
+{
+  "notice": "Synthetic schema examples only. Parameter values and the 72-row inventory are frozen regression examples, not current scientific defaults or a runnable configuration. Consult current_defaults below before selecting parameters. Source files are not shipped; completion and measurement values illustrate shape, not execution. Task and recipe IDs use the documented projections; source FileRefs illustrate hashes of labelled synthetic bytes, not scientific products.",
+  "current_defaults": {
+    "path_resolution": "Documentation paths below are relative to this JSON file.",
+    "parameter_ownership": "../../load_models/docs/FULL_PIPELINE.md#parameter-space-configuration",
+    "readable_parameter_comparison": "../../load_models/docs/PIPELINE_PARAMETERS.html",
+    "alna_design_axes": "../../alna/alna/load_study_design.py",
+    "load_design_axes": "../../load_models/load_models/pipeline_design.py",
+    "load_template": "../../load_models/examples/coarse_study.json",
+    "reference_assumptions": "../../python_scripts/reference_assumptions.py",
+    "usage": "Use the linked owners for current defaults and generate a fresh design for execution. This fixture deliberately retains its synthetic values and identities; it does not track default changes. These documentation pointers are outside the versioned recipe records and scientific identity projections."
+  },
+  "alna_recipe": {
+    "schema": "alna.study.recipe/v1",
+    "study": "w1-design",
+    "profiles": {
+      "elastic": {
+        "path": "inputs/elastic.json",
+        "sha256": "8701cdd5bf7b0a691be436f7ef16878462c0819901a8001eb6157629a6e08e35",
+        "size_bytes": 37,
+        "role": "elastic",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      },
+      "viscous": {
+        "path": "inputs/viscous.json",
+        "sha256": "bc34cc3c27fdc56b68cae5199b649b3922ce7e0cdcc923b6ff942e6dbd4f2d95",
+        "size_bytes": 37,
+        "role": "viscous",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      },
+      "transient": {
+        "path": "inputs/transient.json",
+        "sha256": "fdd061cab1e46f1c65173062c67afc64d6c8497af8064378b1e295ed1cecd743",
+        "size_bytes": 39,
+        "role": "transient",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      },
+      "attenuation": {
+        "path": "inputs/attenuation.json",
+        "sha256": "90d13603ed40719eeda1b02d7e342f4f7b2f622c655553af47c11012027bf68c",
+        "size_bytes": 41,
+        "role": "attenuation",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      }
+    },
+    "model": {
+      "radius_unit_m": 6371000.0,
+      "optional_crust_values": false,
+      "structure": {
+        "dynamic_term": false,
+        "i_layer_icb": null,
+        "i_layer_cmb": null
+      }
+    },
+    "integration": {
+      "minimal_radius_m": 1000.0,
+      "high_degrees_radius_sensibility": 0.0001,
+      "minimal_layer_radius_factor": 1.0,
+      "atol": 1e-14,
+      "rtol": 1e-10,
+      "compute_tides": false,
+      "compute_partials": false
+    },
+    "periods_years": {
+      "1": [
+        0.01,
+        100000.0
+      ],
+      "2": [
+        0.01,
+        100000.0
+      ],
+      "3": [
+        0.01,
+        100000.0
+      ],
+      "4": [
+        0.01,
+        100000.0
+      ],
+      "5": [
+        0.01,
+        100000.0
+      ],
+      "6": [
+        0.01,
+        100000.0
+      ],
+      "7": [
+        0.01,
+        100000.0
+      ],
+      "8": [
+        0.01,
+        100000.0
+      ]
+    },
+    "rheologies": [
+      {
+        "name": "viscous-a",
+        "components": {
+          "viscous_component": true,
+          "transient_component": false
+        },
+        "parameters": [
+          {
+            "symbol": "\\eta_m^{UPPER-MANTLE_0}",
+            "value": 1e+18,
+            "unit": "Pa s"
+          }
+        ],
+        "elastic_reference": "elastic-control"
+      },
+      {
+        "name": "viscous-b",
+        "components": {
+          "viscous_component": true,
+          "transient_component": false
+        },
+        "parameters": [
+          {
+            "symbol": "\\eta_m^{UPPER-MANTLE_0}",
+            "value": 1e+19,
+            "unit": "Pa s"
+          }
+        ],
+        "elastic_reference": "elastic-control"
+      }
+    ],
+    "elastic_references": [
+      {
+        "name": "elastic-control",
+        "parameters": []
+      }
+    ]
+  },
+  "alna_task": {
+    "schema": "alna.study.task/v1",
+    "task_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+    "recipe_sha256": "8369b3cb3e2c9fcd877ffc7ba1158a661250455edfb17b74d1e87180321df034",
+    "kind": "rheology",
+    "name": "viscous-a",
+    "profiles": {
+      "elastic": {
+        "path": "profiles/8701cdd5bf7b0a691be436f7ef16878462c0819901a8001eb6157629a6e08e35.json",
+        "sha256": "8701cdd5bf7b0a691be436f7ef16878462c0819901a8001eb6157629a6e08e35",
+        "size_bytes": 37,
+        "role": "elastic",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      },
+      "viscous": {
+        "path": "profiles/bc34cc3c27fdc56b68cae5199b649b3922ce7e0cdcc923b6ff942e6dbd4f2d95.json",
+        "sha256": "bc34cc3c27fdc56b68cae5199b649b3922ce7e0cdcc923b6ff942e6dbd4f2d95",
+        "size_bytes": 37,
+        "role": "viscous",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      },
+      "transient": {
+        "path": "profiles/fdd061cab1e46f1c65173062c67afc64d6c8497af8064378b1e295ed1cecd743.json",
+        "sha256": "fdd061cab1e46f1c65173062c67afc64d6c8497af8064378b1e295ed1cecd743",
+        "size_bytes": 39,
+        "role": "transient",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      },
+      "attenuation": {
+        "path": "profiles/90d13603ed40719eeda1b02d7e342f4f7b2f622c655553af47c11012027bf68c.json",
+        "sha256": "90d13603ed40719eeda1b02d7e342f4f7b2f622c655553af47c11012027bf68c",
+        "size_bytes": 41,
+        "role": "attenuation",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      }
+    },
+    "model": {
+      "radius_unit_m": 6371000.0,
+      "optional_crust_values": false,
+      "structure": {
+        "dynamic_term": false,
+        "i_layer_icb": null,
+        "i_layer_cmb": null
+      }
+    },
+    "components": {
+      "viscous_component": true,
+      "transient_component": false
+    },
+    "parameters": [
+      {
+        "symbol": "\\eta_m^{UPPER-MANTLE_0}",
+        "value": 1e+18,
+        "unit": "Pa s"
+      }
+    ],
+    "integration": {
+      "minimal_radius_m": 1000.0,
+      "high_degrees_radius_sensibility": 0.0001,
+      "minimal_layer_radius_factor": 1.0,
+      "atol": 1e-14,
+      "rtol": 1e-10,
+      "compute_tides": false,
+      "compute_partials": false
+    },
+    "periods_years": {
+      "1": [
+        0.01,
+        100000.0
+      ],
+      "2": [
+        0.01,
+        100000.0
+      ],
+      "3": [
+        0.01,
+        100000.0
+      ],
+      "4": [
+        0.01,
+        100000.0
+      ],
+      "5": [
+        0.01,
+        100000.0
+      ],
+      "6": [
+        0.01,
+        100000.0
+      ],
+      "7": [
+        0.01,
+        100000.0
+      ],
+      "8": [
+        0.01,
+        100000.0
+      ]
+    },
+    "elastic_reference_id": "alna-dc1bb16f2d8b0619b7134da87bf7e373cbd25578ddc0f39c60f4380d98f778d2",
+    "compatibility": {
+      "elastic_structure_sha256": "26aa1d6fec75ab47d1271a4cee5f04972cf274e843be074004bd4d9317e2d037",
+      "compared_fields": [
+        "profiles.elastic",
+        "model",
+        "integration",
+        "elastic_parameters"
+      ]
+    },
+    "base_model": {
+      "path": "models/alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263.json",
+      "sha256": "8af27191171a4b107a1ed8d54bb264fee25faa36429158ac06b0ef4c52de890a",
+      "size_bytes": 40,
+      "role": "base_model",
+      "citation": "W1 synthetic design fixture; not scientific evidence",
+      "transformations": []
+    },
+    "parameter_line": {
+      "path": "parameter_lines/alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263.jsonl",
+      "sha256": "9dbe656170d2f43392ea200ec6373f29a53157340d6962a2f960d7d46d14ec8d",
+      "size_bytes": 44,
+      "role": "parameter_line",
+      "citation": "W1 synthetic design fixture; not scientific evidence",
+      "transformations": []
+    },
+    "period_table": {
+      "path": "period_tab_per_degree/alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263.json",
+      "sha256": "58088d4596300069912aad17db12fa712f59cd1fe5e7de02b625f0d46b90a6d2",
+      "size_bytes": 42,
+      "role": "period_table",
+      "citation": "W1 synthetic design fixture; not scientific evidence",
+      "transformations": []
+    },
+    "expected_output": "attempts/alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263/<attempt_id>/result/alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263.json"
+  },
+  "completion": {
+    "schema": "alna.study.completion/v1",
+    "task_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+    "task_sha256": "4b084b087583b1e1f35ecbbe0dc4d7366b17f417d604d287c035fdddef46329f",
+    "attempt_id": "4cc1323d-8b78-47ac-96bb-3d03faf3552f",
+    "model": {
+      "path": "attempts/alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263/4cc1323d-8b78-47ac-96bb-3d03faf3552f/result/alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263.json",
+      "sha256": "637c9e598c70061abb89700024dc9a3ed5a9e4b23c96d63c23e7d4481e37f178",
+      "size_bytes": 38,
+      "role": "response",
+      "citation": "W1 synthetic design fixture; not scientific evidence",
+      "transformations": []
+    },
+    "period_table": {
+      "path": "period_tab_per_degree/alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263.json",
+      "sha256": "58088d4596300069912aad17db12fa712f59cd1fe5e7de02b625f0d46b90a6d2",
+      "size_bytes": 42,
+      "role": "period_table",
+      "citation": "W1 synthetic design fixture; not scientific evidence",
+      "transformations": []
+    },
+    "parameters": [
+      {
+        "symbol": "\\eta_m^{UPPER-MANTLE_0}",
+        "value": 1e+18,
+        "unit": "Pa s"
+      }
+    ],
+    "components": {
+      "viscous_component": true,
+      "transient_component": false
+    },
+    "structure": {
+      "dynamic_term": false,
+      "i_layer_icb": 1,
+      "i_layer_cmb": 2
+    },
+    "boundaries": [
+      "load",
+      "shear",
+      "potential"
+    ],
+    "response_components": [
+      "h",
+      "l",
+      "k"
+    ],
+    "frame": "ALNA isomorphic (zero external degree-one potential)",
+    "elastic_reference_id": "alna-dc1bb16f2d8b0619b7134da87bf7e373cbd25578ddc0f39c60f4380d98f778d2",
+    "compatibility": {
+      "elastic_structure_sha256": "26aa1d6fec75ab47d1271a4cee5f04972cf274e843be074004bd4d9317e2d037",
+      "compared_fields": [
+        "profiles.elastic",
+        "model",
+        "integration",
+        "elastic_parameters"
+      ]
+    },
+    "verification": {
+      "verified_at": "2026-11-12T12:00:00Z",
+      "verifier_identity": "cb60e0f3901a585128f38e170645b96c10b16e3a18f9626f5fc48b4753e76ebc",
+      "compute_tides": false,
+      "compute_partials": false,
+      "degrees": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "samples_per_degree": {
+        "1": 2,
+        "2": 2,
+        "3": 2,
+        "4": 2,
+        "5": 2,
+        "6": 2,
+        "7": 2,
+        "8": 2
+      },
+      "finite_response": true,
+      "shape_verified": true,
+      "source_hashes_verified": true
+    },
+    "measurements": {
+      "wall_seconds": 2.0,
+      "cpu_seconds": 1.9,
+      "peak_rss_bytes": 1048576,
+      "scope": "synthetic process tree example",
+      "method": "fixture, not measured",
+      "unavailable_reason": null
+    }
+  },
+  "collection": {
+    "schema": "alna.study.collection/v1",
+    "study": "w1-design",
+    "recipe_sha256": "8369b3cb3e2c9fcd877ffc7ba1158a661250455edfb17b74d1e87180321df034",
+    "requested_task_ids": [
+      "alna-dc1bb16f2d8b0619b7134da87bf7e373cbd25578ddc0f39c60f4380d98f778d2",
+      "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d"
+    ],
+    "load_target_ids": [
+      "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d"
+    ],
+    "entries": [
+      {
+        "path": "completions/alna-dc1bb16f2d8b0619b7134da87bf7e373cbd25578ddc0f39c60f4380d98f778d2.json",
+        "sha256": "2b26d86a2b9606b11cc6aaa503463ae3ef734b0a2b324428adf8e65b2b13ec91",
+        "size_bytes": 40,
+        "role": "completion",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      },
+      {
+        "path": "completions/alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263.json",
+        "sha256": "2b26d86a2b9606b11cc6aaa503463ae3ef734b0a2b324428adf8e65b2b13ec91",
+        "size_bytes": 40,
+        "role": "completion",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      },
+      {
+        "path": "completions/alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d.json",
+        "sha256": "2b26d86a2b9606b11cc6aaa503463ae3ef734b0a2b324428adf8e65b2b13ec91",
+        "size_bytes": 40,
+        "role": "completion",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      }
+    ],
+    "complete": true
+  },
+  "load_recipe": {
+    "schema": "load.study.recipe/v1",
+    "study": "w1-design",
+    "collection": {
+      "path": "../alna-study/collection.json",
+      "sha256": "6162ee79564a00f67c4c448b2ab2af45a8f2fc9ebb92671b66f39f40364f4919",
+      "size_bytes": 40,
+      "role": "collection",
+      "citation": "W1 synthetic design fixture; not scientific evidence",
+      "transformations": []
+    },
+    "target_ids": "all",
+    "products": [
+      {
+        "selector": "csr_ddk5",
+        "source": {
+          "path": "inputs/csr_ddk5.nc",
+          "sha256": "ecccf80c937ad9fcfb706ab4021fd5ca3c4ddb3c1d90a06b840f44689e0f242c",
+          "size_bytes": 42,
+          "role": "contemporary",
+          "citation": "W1 synthetic design fixture; not scientific evidence",
+          "transformations": []
+        },
+        "producer_record": {
+          "path": "inputs/csr_ddk5-producer.json",
+          "sha256": "8106f39f37a27139669b46003c9ad624f543901a551b73ea24a0b46d9c7035b2",
+          "size_bytes": 45,
+          "role": "producer_record",
+          "citation": "W1 synthetic design fixture; not scientific evidence",
+          "transformations": []
+        },
+        "ewh_reference": {
+          "source": {
+            "path": "inputs/source-ewh.nc",
+            "sha256": "0d79ac98bd0c9224ec3f15e7634870182c4448ea2da992d734d68ca710e6abc8",
+            "size_bytes": 43,
+            "role": "ewh_reference",
+            "citation": "W1 synthetic design fixture; not scientific evidence",
+            "transformations": []
+          },
+          "variable": "load_potential",
+          "earth_radius_m": 6371000.0,
+          "earth_density_kg_m3": 5517.0,
+          "water_density_kg_m3": 1000.0,
+          "reference_frame": "CF"
+        },
+        "declarations": {
+          "path": "inputs/csr_ddk5-declarations.json",
+          "sha256": "56b96ba1bac24634296c92c34c5d10ad8300a52fb5309d851edfd800c508fad1",
+          "size_bytes": 42,
+          "role": "declarations",
+          "citation": "W1 synthetic design fixture; not scientific evidence",
+          "transformations": []
+        }
+      },
+      {
+        "selector": "gfz_ddk5",
+        "source": {
+          "path": "inputs/gfz_ddk5.nc",
+          "sha256": "ecccf80c937ad9fcfb706ab4021fd5ca3c4ddb3c1d90a06b840f44689e0f242c",
+          "size_bytes": 42,
+          "role": "contemporary",
+          "citation": "W1 synthetic design fixture; not scientific evidence",
+          "transformations": []
+        },
+        "producer_record": {
+          "path": "inputs/gfz_ddk5-producer.json",
+          "sha256": "8106f39f37a27139669b46003c9ad624f543901a551b73ea24a0b46d9c7035b2",
+          "size_bytes": 45,
+          "role": "producer_record",
+          "citation": "W1 synthetic design fixture; not scientific evidence",
+          "transformations": []
+        },
+        "ewh_reference": {
+          "source": {
+            "path": "inputs/source-ewh.nc",
+            "sha256": "0d79ac98bd0c9224ec3f15e7634870182c4448ea2da992d734d68ca710e6abc8",
+            "size_bytes": 43,
+            "role": "ewh_reference",
+            "citation": "W1 synthetic design fixture; not scientific evidence",
+            "transformations": []
+          },
+          "variable": "load_potential",
+          "earth_radius_m": 6371000.0,
+          "earth_density_kg_m3": 5517.0,
+          "water_density_kg_m3": 1000.0,
+          "reference_frame": "CF"
+        },
+        "declarations": {
+          "path": "inputs/gfz_ddk5-declarations.json",
+          "sha256": "56b96ba1bac24634296c92c34c5d10ad8300a52fb5309d851edfd800c508fad1",
+          "size_bytes": 42,
+          "role": "declarations",
+          "citation": "W1 synthetic design fixture; not scientific evidence",
+          "transformations": []
+        }
+      },
+      {
+        "selector": "jpl_ddk5",
+        "source": {
+          "path": "inputs/jpl_ddk5.nc",
+          "sha256": "ecccf80c937ad9fcfb706ab4021fd5ca3c4ddb3c1d90a06b840f44689e0f242c",
+          "size_bytes": 42,
+          "role": "contemporary",
+          "citation": "W1 synthetic design fixture; not scientific evidence",
+          "transformations": []
+        },
+        "producer_record": {
+          "path": "inputs/jpl_ddk5-producer.json",
+          "sha256": "8106f39f37a27139669b46003c9ad624f543901a551b73ea24a0b46d9c7035b2",
+          "size_bytes": 45,
+          "role": "producer_record",
+          "citation": "W1 synthetic design fixture; not scientific evidence",
+          "transformations": []
+        },
+        "ewh_reference": {
+          "source": {
+            "path": "inputs/source-ewh.nc",
+            "sha256": "0d79ac98bd0c9224ec3f15e7634870182c4448ea2da992d734d68ca710e6abc8",
+            "size_bytes": 43,
+            "role": "ewh_reference",
+            "citation": "W1 synthetic design fixture; not scientific evidence",
+            "transformations": []
+          },
+          "variable": "load_potential",
+          "earth_radius_m": 6371000.0,
+          "earth_density_kg_m3": 5517.0,
+          "water_density_kg_m3": 1000.0,
+          "reference_frame": "CF"
+        },
+        "declarations": {
+          "path": "inputs/jpl_ddk5-declarations.json",
+          "sha256": "56b96ba1bac24634296c92c34c5d10ad8300a52fb5309d851edfd800c508fad1",
+          "size_bytes": 42,
+          "role": "declarations",
+          "citation": "W1 synthetic design fixture; not scientific evidence",
+          "transformations": []
+        }
+      },
+      {
+        "selector": "itsg_ddk5",
+        "source": {
+          "path": "inputs/itsg_ddk5.nc",
+          "sha256": "ecccf80c937ad9fcfb706ab4021fd5ca3c4ddb3c1d90a06b840f44689e0f242c",
+          "size_bytes": 42,
+          "role": "contemporary",
+          "citation": "W1 synthetic design fixture; not scientific evidence",
+          "transformations": []
+        },
+        "producer_record": {
+          "path": "inputs/itsg_ddk5-producer.json",
+          "sha256": "8106f39f37a27139669b46003c9ad624f543901a551b73ea24a0b46d9c7035b2",
+          "size_bytes": 45,
+          "role": "producer_record",
+          "citation": "W1 synthetic design fixture; not scientific evidence",
+          "transformations": []
+        },
+        "ewh_reference": {
+          "source": {
+            "path": "inputs/source-ewh.nc",
+            "sha256": "0d79ac98bd0c9224ec3f15e7634870182c4448ea2da992d734d68ca710e6abc8",
+            "size_bytes": 43,
+            "role": "ewh_reference",
+            "citation": "W1 synthetic design fixture; not scientific evidence",
+            "transformations": []
+          },
+          "variable": "load_potential",
+          "earth_radius_m": 6371000.0,
+          "earth_density_kg_m3": 5517.0,
+          "water_density_kg_m3": 1000.0,
+          "reference_frame": "CF"
+        },
+        "declarations": {
+          "path": "inputs/itsg_ddk5-declarations.json",
+          "sha256": "56b96ba1bac24634296c92c34c5d10ad8300a52fb5309d851edfd800c508fad1",
+          "size_bytes": 42,
+          "role": "declarations",
+          "citation": "W1 synthetic design fixture; not scientific evidence",
+          "transformations": []
+        }
+      },
+      {
+        "selector": "filled_mssa",
+        "source": {
+          "path": "inputs/filled_mssa.nc",
+          "sha256": "ecccf80c937ad9fcfb706ab4021fd5ca3c4ddb3c1d90a06b840f44689e0f242c",
+          "size_bytes": 42,
+          "role": "contemporary",
+          "citation": "W1 synthetic design fixture; not scientific evidence",
+          "transformations": []
+        },
+        "producer_record": {
+          "path": "inputs/filled_mssa-producer.json",
+          "sha256": "8106f39f37a27139669b46003c9ad624f543901a551b73ea24a0b46d9c7035b2",
+          "size_bytes": 45,
+          "role": "producer_record",
+          "citation": "W1 synthetic design fixture; not scientific evidence",
+          "transformations": []
+        },
+        "ewh_reference": {
+          "source": {
+            "path": "inputs/source-ewh.nc",
+            "sha256": "0d79ac98bd0c9224ec3f15e7634870182c4448ea2da992d734d68ca710e6abc8",
+            "size_bytes": 43,
+            "role": "ewh_reference",
+            "citation": "W1 synthetic design fixture; not scientific evidence",
+            "transformations": []
+          },
+          "variable": "load_potential",
+          "earth_radius_m": 6371000.0,
+          "earth_density_kg_m3": 5517.0,
+          "water_density_kg_m3": 1000.0,
+          "reference_frame": "CF"
+        },
+        "declarations": {
+          "path": "inputs/filled_mssa-declarations.json",
+          "sha256": "56b96ba1bac24634296c92c34c5d10ad8300a52fb5309d851edfd800c508fad1",
+          "size_bytes": 42,
+          "role": "declarations",
+          "citation": "W1 synthetic design fixture; not scientific evidence",
+          "transformations": []
+        }
+      }
+    ],
+    "product_modes": [
+      {
+        "product": "csr_ddk5",
+        "mode": "trend"
+      },
+      {
+        "product": "gfz_ddk5",
+        "mode": "trend"
+      },
+      {
+        "product": "jpl_ddk5",
+        "mode": "trend"
+      },
+      {
+        "product": "itsg_ddk5",
+        "mode": "trend"
+      },
+      {
+        "product": "filled_mssa",
+        "mode": "trend"
+      },
+      {
+        "product": "filled_mssa",
+        "mode": "monthly"
+      }
+    ],
+    "frederikse": [
+      "min",
+      "mean",
+      "max"
+    ],
+    "lia": [
+      {
+        "name": "off",
+        "enabled": false,
+        "start_year": null,
+        "end_year": null,
+        "amplitude_mm": 0.0
+      },
+      {
+        "name": "synthetic-on",
+        "enabled": true,
+        "start_year": 1500.0,
+        "end_year": 1850.0,
+        "amplitude_mm": -1.0
+      }
+    ],
+    "time": {
+      "time_step_seconds": 2629800.0,
+      "plateau_start_year": -500.0,
+      "bridge_years": 50.0,
+      "pole_prehistory": "hold_first"
+    },
+    "spatial": {
+      "harmonic_limit": 8,
+      "quadrature_latitudes": [
+        80.0,
+        60.0,
+        40.0,
+        20.0,
+        0.0,
+        -20.0,
+        -40.0,
+        -60.0,
+        -80.0
+      ],
+      "quadrature_longitudes": [
+        -170.0,
+        -150.0,
+        -130.0,
+        -110.0,
+        -90.0,
+        -70.0,
+        -50.0,
+        -30.0,
+        -10.0,
+        10.0,
+        30.0,
+        50.0,
+        70.0,
+        90.0,
+        110.0,
+        130.0,
+        150.0,
+        170.0
+      ],
+      "conditioning_relative_error_budget": 0.01,
+      "threshold_mm_per_year": 12.0
+    },
+    "convention": {
+      "reference_frame": "ALNA isomorphic (zero external degree-one potential)",
+      "mass_convention": "preserve",
+      "normalization": "4pi",
+      "condon_shortley_phase": false,
+      "longitude_direction": "east"
+    },
+    "normalization": {
+      "tolerance_mm_per_year": 0.001,
+      "max_trials": 3,
+      "stagnation_trials": 5
+    },
+    "initial_normalization": 1.0,
+    "sources": {
+      "frederikse_csv": {
+        "path": "inputs/frederikse_csv.dat",
+        "sha256": "8f1797ba12b255f40fc1a74ae6bdb72060da43f3cace889fef0e5e10920ebfaf",
+        "size_bytes": 44,
+        "role": "frederikse_csv",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      },
+      "pole_c01": {
+        "path": "inputs/pole_c01.dat",
+        "sha256": "77ca95402b62572bf05d7c146300d9ab6b60afaa54301a2aba2ac399deb241ba",
+        "size_bytes": 38,
+        "role": "pole_c01",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      },
+      "spatial_geometry": {
+        "path": "inputs/spatial_geometry.dat",
+        "sha256": "278ad385114d6dcfb5ce4c42d24429176fbd608a4c6f43b02e57570b7941313b",
+        "size_bytes": 46,
+        "role": "spatial_geometry",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      },
+      "ddk5_kernel": {
+        "path": "inputs/ddk5_kernel.dat",
+        "sha256": "5361b99827f93f8e3a160205ed4cc20bda096b705264f90d547d7f12e3715dbd",
+        "size_bytes": 41,
+        "role": "ddk5_kernel",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      },
+      "ddk7_kernel": {
+        "path": "inputs/ddk7_kernel.dat",
+        "sha256": "598adc8227692e2799e541ab8646e14d1baae171e0212a37b870179ed27ee6c8",
+        "size_bytes": 41,
+        "role": "ddk7_kernel",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      }
+    },
+    "history_method": "percentile"
+  },
+  "producer_declarations": {
+    "schema": "load.study.producer/v1",
+    "units": "mm",
+    "reference_frame": "CF",
+    "normalization": "4pi",
+    "condon_shortley_phase": false,
+    "longitude_direction": "east",
+    "harmonic_limit": 8,
+    "grid": {
+      "latitudes": [
+        80.0,
+        60.0,
+        40.0,
+        20.0,
+        0.0,
+        -20.0,
+        -40.0,
+        -60.0,
+        -80.0
+      ],
+      "longitudes": [
+        -170.0,
+        -150.0,
+        -130.0,
+        -110.0,
+        -90.0,
+        -70.0,
+        -50.0,
+        -30.0,
+        -10.0,
+        10.0,
+        30.0,
+        50.0,
+        70.0,
+        90.0,
+        110.0,
+        130.0,
+        150.0,
+        170.0
+      ]
+    },
+    "dates": [
+      "2002-12-15T00:00:00",
+      "2003-01-15T00:00:00",
+      "2022-12-15T00:00:00"
+    ],
+    "interpolation_variable": "interpolated",
+    "mask_source": {
+      "path": "inputs/geometry.json",
+      "sha256": "d77b45862fb344e3ddb40743edae9be757434797096e6dcd02fabcdbf9e0797f",
+      "size_bytes": 38,
+      "role": "geometry",
+      "citation": "W1 synthetic design fixture; not scientific evidence",
+      "transformations": []
+    },
+    "upstream_corrections": [
+      {
+        "name": "DDK",
+        "applied": true,
+        "evidence": {
+          "path": "inputs/DDK-evidence.json",
+          "sha256": "909decf942b84f3cbfff26bede49280e0b9fb732039f7ca0545ffde0047aa746",
+          "size_bytes": 33,
+          "role": "DDK",
+          "citation": "W1 synthetic design fixture; not scientific evidence",
+          "transformations": []
+        }
+      },
+      {
+        "name": "TN-14",
+        "applied": true,
+        "evidence": {
+          "path": "inputs/TN-14-evidence.json",
+          "sha256": "97a944d0a8a2304d242053978a1abd0668f4074e2cd1c5d73c78d4babda900ca",
+          "size_bytes": 35,
+          "role": "TN-14",
+          "citation": "W1 synthetic design fixture; not scientific evidence",
+          "transformations": []
+        }
+      },
+      {
+        "name": "GIA",
+        "applied": true,
+        "evidence": {
+          "path": "inputs/GIA-evidence.json",
+          "sha256": "a5a6516413009707b1d349695d6477ae10bd482ff86a9dba007fa06abfef4487",
+          "size_bytes": 33,
+          "role": "GIA",
+          "citation": "W1 synthetic design fixture; not scientific evidence",
+          "transformations": []
+        }
+      }
+    ],
+    "conventional_pole_model": "IERS 2018 secular pole; conventional k2=0.3077+0.0036i",
+    "correction_provenance": "Synthetic declared conventional solid pole",
+    "ocean_pole_correction_provenance": "Synthetic declared upstream ocean pole correction",
+    "ddk": 7
+  },
+  "coverage": {
+    "schema": "load.study.coverage/v1",
+    "input": {
+      "harmonic_limit": 8,
+      "sample_count": 61201,
+      "time_step_seconds": 2629800.0,
+      "origin": "2000-01-01T00:00:00",
+      "first_seconds": -78900000000.0,
+      "physical_forward_count": 30301,
+      "bridge_intervals": 600,
+      "physical_bounds_seconds": [
+        -78900000000.0,
+        725846400.0
+      ],
+      "observation_dates": [
+        "2002-12-15T00:00:00",
+        "2003-01-15T00:00:00",
+        "2022-12-15T00:00:00"
+      ],
+      "historical_dates": [
+        "1900-01-01T00:00:00",
+        "2002-01-01T00:00:00"
+      ],
+      "source_support": [
+        {
+          "path": "inputs/filled_mssa.nc",
+          "sha256": "ecccf80c937ad9fcfb706ab4021fd5ca3c4ddb3c1d90a06b840f44689e0f242c",
+          "size_bytes": 42,
+          "role": "contemporary",
+          "citation": "W1 synthetic design fixture; not scientific evidence",
+          "transformations": []
+        }
+      ],
+      "time_policy": {
+        "time_step_seconds": 2629800.0,
+        "plateau_start_year": -500.0,
+        "bridge_years": 50.0,
+        "pole_prehistory": "hold_first"
+      }
+    },
+    "degrees": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "minimum_hz": 6.213249028093453e-12,
+    "maximum_hz": 1.9012542025965965e-07,
+    "minimum_period_years": 0.1666693899782135,
+    "maximum_period_years": 5100.083333333333
+  },
+  "load_task": {
+    "schema": "load.study.task/v1",
+    "task_id": "load-e736030daf1193b3de091b356be3936992bd67d1fb2c83240371c5b1f0a3c465",
+    "recipe_sha256": "7d65072ed8a5f13e3a4e9af957ad79a843cb7af79c90b942a5ff82e9d34dc1e1",
+    "collection_sha256": "6162ee79564a00f67c4c448b2ab2af45a8f2fc9ebb92671b66f39f40364f4919",
+    "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+    "elastic_reference_id": "alna-dc1bb16f2d8b0619b7134da87bf7e373cbd25578ddc0f39c60f4380d98f778d2",
+    "product": "csr_ddk5",
+    "mode": "trend",
+    "lia": {
+      "name": "off",
+      "enabled": false,
+      "start_year": null,
+      "end_year": null,
+      "amplitude_mm": 0.0
+    },
+    "frederikse_requested": "min",
+    "frederikse_canonical": "lower",
+    "coverage": {
+      "schema": "load.study.coverage/v1",
+      "input": {
+        "harmonic_limit": 8,
+        "sample_count": 61201,
+        "time_step_seconds": 2629800.0,
+        "origin": "2000-01-01T00:00:00",
+        "first_seconds": -78900000000.0,
+        "physical_forward_count": 30301,
+        "bridge_intervals": 600,
+        "physical_bounds_seconds": [
+          -78900000000.0,
+          725846400.0
+        ],
+        "observation_dates": [
+          "2002-12-15T00:00:00",
+          "2003-01-15T00:00:00",
+          "2022-12-15T00:00:00"
+        ],
+        "historical_dates": [
+          "1900-01-01T00:00:00",
+          "2002-01-01T00:00:00"
+        ],
+        "source_support": [
+          {
+            "path": "inputs/filled_mssa.nc",
+            "sha256": "ecccf80c937ad9fcfb706ab4021fd5ca3c4ddb3c1d90a06b840f44689e0f242c",
+            "size_bytes": 42,
+            "role": "contemporary",
+            "citation": "W1 synthetic design fixture; not scientific evidence",
+            "transformations": []
+          }
+        ],
+        "time_policy": {
+          "time_step_seconds": 2629800.0,
+          "plateau_start_year": -500.0,
+          "bridge_years": 50.0,
+          "pole_prehistory": "hold_first"
+        }
+      },
+      "degrees": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "minimum_hz": 6.213249028093453e-12,
+      "maximum_hz": 1.9012542025965965e-07,
+      "minimum_period_years": 0.1666693899782135,
+      "maximum_period_years": 5100.083333333333
+    },
+    "prepared_sources": [
+      {
+        "path": "prepared_inputs/48aed2374cea5f3bbbee1c8742439be758dcc1e999e0e3f0e03c1ee80e3565a0/contemporary.nc",
+        "sha256": "ecccf80c937ad9fcfb706ab4021fd5ca3c4ddb3c1d90a06b840f44689e0f242c",
+        "size_bytes": 42,
+        "role": "contemporary",
+        "citation": "W1 synthetic design fixture; not scientific evidence",
+        "transformations": []
+      }
+    ],
+    "manifest": {
+      "path": "manifests/913be61629bf526ec23a58e7ea7c74eae0ddcdbb6a5ad15692123aadd8e06b7f/manifest.json",
+      "sha256": "0e9a212e597370dde7f884c67b758d8755cb3eae2dab2b32bafc7f64c62d25c5",
+      "size_bytes": 48,
+      "role": "execution_manifest",
+      "citation": "W1 synthetic design fixture; not scientific evidence",
+      "transformations": []
+    },
+    "manifest_task_id": "trend-ad17484cbe323426324ab0324be5f97faf4b689a5fd94fbd129fff5185f6ba87",
+    "scientific_identity": "373058bdf08eb903a789d990191b989c9539e112fb9562808c1486d4331a7bfc"
+  },
+  "execution_serial": {
+    "schema": "study.execution/v1",
+    "backend": "serial",
+    "workers": 1,
+    "max_running": null,
+    "account": null,
+    "partition": null,
+    "walltime": null,
+    "memory": null,
+    "cpus_per_task": 1,
+    "python_module": null,
+    "dry_run": true,
+    "export_script": null,
+    "wait": true,
+    "measure_resources": true,
+    "batches": {
+      "harmonic_width": 16,
+      "frequency_width": 3,
+      "time_width": 4
+    }
+  },
+  "execution_parallel": {
+    "schema": "study.execution/v1",
+    "backend": "parallel",
+    "workers": 2,
+    "max_running": null,
+    "account": null,
+    "partition": null,
+    "walltime": null,
+    "memory": null,
+    "cpus_per_task": 1,
+    "python_module": null,
+    "dry_run": true,
+    "export_script": null,
+    "wait": true,
+    "measure_resources": true,
+    "batches": {
+      "harmonic_width": 16,
+      "frequency_width": 3,
+      "time_width": 4
+    }
+  },
+  "execution_slurm": {
+    "schema": "study.execution/v1",
+    "backend": "slurm",
+    "workers": 1,
+    "max_running": 2,
+    "account": "example-account",
+    "partition": "example-partition",
+    "walltime": "01:00:00",
+    "memory": "4G",
+    "cpus_per_task": 1,
+    "python_module": "python/3.12",
+    "dry_run": true,
+    "export_script": null,
+    "wait": false,
+    "measure_resources": true,
+    "batches": {
+      "harmonic_width": 16,
+      "frequency_width": 3,
+      "time_width": 4
+    }
+  },
+  "execution_alna": {
+    "schema": "study.execution/v1",
+    "backend": "serial",
+    "workers": 1,
+    "max_running": null,
+    "account": null,
+    "partition": null,
+    "walltime": null,
+    "memory": null,
+    "cpus_per_task": 1,
+    "python_module": null,
+    "dry_run": true,
+    "export_script": null,
+    "wait": true,
+    "measure_resources": true,
+    "batches": null
+  },
+  "inventory_count": 72,
+  "inventory": [
+    {
+      "index": 1,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "csr_ddk5",
+      "mode": "trend",
+      "lia": "off",
+      "frederikse_requested": "min",
+      "frederikse_canonical": "lower"
+    },
+    {
+      "index": 2,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "csr_ddk5",
+      "mode": "trend",
+      "lia": "off",
+      "frederikse_requested": "mean",
+      "frederikse_canonical": "mean"
+    },
+    {
+      "index": 3,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "csr_ddk5",
+      "mode": "trend",
+      "lia": "off",
+      "frederikse_requested": "max",
+      "frederikse_canonical": "upper"
+    },
+    {
+      "index": 4,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "csr_ddk5",
+      "mode": "trend",
+      "lia": "synthetic-on",
+      "frederikse_requested": "min",
+      "frederikse_canonical": "lower"
+    },
+    {
+      "index": 5,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "csr_ddk5",
+      "mode": "trend",
+      "lia": "synthetic-on",
+      "frederikse_requested": "mean",
+      "frederikse_canonical": "mean"
+    },
+    {
+      "index": 6,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "csr_ddk5",
+      "mode": "trend",
+      "lia": "synthetic-on",
+      "frederikse_requested": "max",
+      "frederikse_canonical": "upper"
+    },
+    {
+      "index": 7,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "gfz_ddk5",
+      "mode": "trend",
+      "lia": "off",
+      "frederikse_requested": "min",
+      "frederikse_canonical": "lower"
+    },
+    {
+      "index": 8,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "gfz_ddk5",
+      "mode": "trend",
+      "lia": "off",
+      "frederikse_requested": "mean",
+      "frederikse_canonical": "mean"
+    },
+    {
+      "index": 9,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "gfz_ddk5",
+      "mode": "trend",
+      "lia": "off",
+      "frederikse_requested": "max",
+      "frederikse_canonical": "upper"
+    },
+    {
+      "index": 10,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "gfz_ddk5",
+      "mode": "trend",
+      "lia": "synthetic-on",
+      "frederikse_requested": "min",
+      "frederikse_canonical": "lower"
+    },
+    {
+      "index": 11,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "gfz_ddk5",
+      "mode": "trend",
+      "lia": "synthetic-on",
+      "frederikse_requested": "mean",
+      "frederikse_canonical": "mean"
+    },
+    {
+      "index": 12,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "gfz_ddk5",
+      "mode": "trend",
+      "lia": "synthetic-on",
+      "frederikse_requested": "max",
+      "frederikse_canonical": "upper"
+    },
+    {
+      "index": 13,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "jpl_ddk5",
+      "mode": "trend",
+      "lia": "off",
+      "frederikse_requested": "min",
+      "frederikse_canonical": "lower"
+    },
+    {
+      "index": 14,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "jpl_ddk5",
+      "mode": "trend",
+      "lia": "off",
+      "frederikse_requested": "mean",
+      "frederikse_canonical": "mean"
+    },
+    {
+      "index": 15,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "jpl_ddk5",
+      "mode": "trend",
+      "lia": "off",
+      "frederikse_requested": "max",
+      "frederikse_canonical": "upper"
+    },
+    {
+      "index": 16,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "jpl_ddk5",
+      "mode": "trend",
+      "lia": "synthetic-on",
+      "frederikse_requested": "min",
+      "frederikse_canonical": "lower"
+    },
+    {
+      "index": 17,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "jpl_ddk5",
+      "mode": "trend",
+      "lia": "synthetic-on",
+      "frederikse_requested": "mean",
+      "frederikse_canonical": "mean"
+    },
+    {
+      "index": 18,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "jpl_ddk5",
+      "mode": "trend",
+      "lia": "synthetic-on",
+      "frederikse_requested": "max",
+      "frederikse_canonical": "upper"
+    },
+    {
+      "index": 19,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "itsg_ddk5",
+      "mode": "trend",
+      "lia": "off",
+      "frederikse_requested": "min",
+      "frederikse_canonical": "lower"
+    },
+    {
+      "index": 20,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "itsg_ddk5",
+      "mode": "trend",
+      "lia": "off",
+      "frederikse_requested": "mean",
+      "frederikse_canonical": "mean"
+    },
+    {
+      "index": 21,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "itsg_ddk5",
+      "mode": "trend",
+      "lia": "off",
+      "frederikse_requested": "max",
+      "frederikse_canonical": "upper"
+    },
+    {
+      "index": 22,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "itsg_ddk5",
+      "mode": "trend",
+      "lia": "synthetic-on",
+      "frederikse_requested": "min",
+      "frederikse_canonical": "lower"
+    },
+    {
+      "index": 23,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "itsg_ddk5",
+      "mode": "trend",
+      "lia": "synthetic-on",
+      "frederikse_requested": "mean",
+      "frederikse_canonical": "mean"
+    },
+    {
+      "index": 24,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "itsg_ddk5",
+      "mode": "trend",
+      "lia": "synthetic-on",
+      "frederikse_requested": "max",
+      "frederikse_canonical": "upper"
+    },
+    {
+      "index": 25,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "filled_mssa",
+      "mode": "trend",
+      "lia": "off",
+      "frederikse_requested": "min",
+      "frederikse_canonical": "lower"
+    },
+    {
+      "index": 26,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "filled_mssa",
+      "mode": "trend",
+      "lia": "off",
+      "frederikse_requested": "mean",
+      "frederikse_canonical": "mean"
+    },
+    {
+      "index": 27,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "filled_mssa",
+      "mode": "trend",
+      "lia": "off",
+      "frederikse_requested": "max",
+      "frederikse_canonical": "upper"
+    },
+    {
+      "index": 28,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "filled_mssa",
+      "mode": "trend",
+      "lia": "synthetic-on",
+      "frederikse_requested": "min",
+      "frederikse_canonical": "lower"
+    },
+    {
+      "index": 29,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "filled_mssa",
+      "mode": "trend",
+      "lia": "synthetic-on",
+      "frederikse_requested": "mean",
+      "frederikse_canonical": "mean"
+    },
+    {
+      "index": 30,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "filled_mssa",
+      "mode": "trend",
+      "lia": "synthetic-on",
+      "frederikse_requested": "max",
+      "frederikse_canonical": "upper"
+    },
+    {
+      "index": 31,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "filled_mssa",
+      "mode": "monthly",
+      "lia": "off",
+      "frederikse_requested": "min",
+      "frederikse_canonical": "lower"
+    },
+    {
+      "index": 32,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "filled_mssa",
+      "mode": "monthly",
+      "lia": "off",
+      "frederikse_requested": "mean",
+      "frederikse_canonical": "mean"
+    },
+    {
+      "index": 33,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "filled_mssa",
+      "mode": "monthly",
+      "lia": "off",
+      "frederikse_requested": "max",
+      "frederikse_canonical": "upper"
+    },
+    {
+      "index": 34,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "filled_mssa",
+      "mode": "monthly",
+      "lia": "synthetic-on",
+      "frederikse_requested": "min",
+      "frederikse_canonical": "lower"
+    },
+    {
+      "index": 35,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "filled_mssa",
+      "mode": "monthly",
+      "lia": "synthetic-on",
+      "frederikse_requested": "mean",
+      "frederikse_canonical": "mean"
+    },
+    {
+      "index": 36,
+      "target_id": "alna-6447638af24915c684e8a77b17973ef564d6f84552d3a8e5193df32de14afd4d",
+      "product": "filled_mssa",
+      "mode": "monthly",
+      "lia": "synthetic-on",
+      "frederikse_requested": "max",
+      "frederikse_canonical": "upper"
+    },
+    {
+      "index": 37,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "csr_ddk5",
+      "mode": "trend",
+      "lia": "off",
+      "frederikse_requested": "min",
+      "frederikse_canonical": "lower"
+    },
+    {
+      "index": 38,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "csr_ddk5",
+      "mode": "trend",
+      "lia": "off",
+      "frederikse_requested": "mean",
+      "frederikse_canonical": "mean"
+    },
+    {
+      "index": 39,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "csr_ddk5",
+      "mode": "trend",
+      "lia": "off",
+      "frederikse_requested": "max",
+      "frederikse_canonical": "upper"
+    },
+    {
+      "index": 40,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "csr_ddk5",
+      "mode": "trend",
+      "lia": "synthetic-on",
+      "frederikse_requested": "min",
+      "frederikse_canonical": "lower"
+    },
+    {
+      "index": 41,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "csr_ddk5",
+      "mode": "trend",
+      "lia": "synthetic-on",
+      "frederikse_requested": "mean",
+      "frederikse_canonical": "mean"
+    },
+    {
+      "index": 42,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "csr_ddk5",
+      "mode": "trend",
+      "lia": "synthetic-on",
+      "frederikse_requested": "max",
+      "frederikse_canonical": "upper"
+    },
+    {
+      "index": 43,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "gfz_ddk5",
+      "mode": "trend",
+      "lia": "off",
+      "frederikse_requested": "min",
+      "frederikse_canonical": "lower"
+    },
+    {
+      "index": 44,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "gfz_ddk5",
+      "mode": "trend",
+      "lia": "off",
+      "frederikse_requested": "mean",
+      "frederikse_canonical": "mean"
+    },
+    {
+      "index": 45,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "gfz_ddk5",
+      "mode": "trend",
+      "lia": "off",
+      "frederikse_requested": "max",
+      "frederikse_canonical": "upper"
+    },
+    {
+      "index": 46,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "gfz_ddk5",
+      "mode": "trend",
+      "lia": "synthetic-on",
+      "frederikse_requested": "min",
+      "frederikse_canonical": "lower"
+    },
+    {
+      "index": 47,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "gfz_ddk5",
+      "mode": "trend",
+      "lia": "synthetic-on",
+      "frederikse_requested": "mean",
+      "frederikse_canonical": "mean"
+    },
+    {
+      "index": 48,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "gfz_ddk5",
+      "mode": "trend",
+      "lia": "synthetic-on",
+      "frederikse_requested": "max",
+      "frederikse_canonical": "upper"
+    },
+    {
+      "index": 49,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "jpl_ddk5",
+      "mode": "trend",
+      "lia": "off",
+      "frederikse_requested": "min",
+      "frederikse_canonical": "lower"
+    },
+    {
+      "index": 50,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "jpl_ddk5",
+      "mode": "trend",
+      "lia": "off",
+      "frederikse_requested": "mean",
+      "frederikse_canonical": "mean"
+    },
+    {
+      "index": 51,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "jpl_ddk5",
+      "mode": "trend",
+      "lia": "off",
+      "frederikse_requested": "max",
+      "frederikse_canonical": "upper"
+    },
+    {
+      "index": 52,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "jpl_ddk5",
+      "mode": "trend",
+      "lia": "synthetic-on",
+      "frederikse_requested": "min",
+      "frederikse_canonical": "lower"
+    },
+    {
+      "index": 53,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "jpl_ddk5",
+      "mode": "trend",
+      "lia": "synthetic-on",
+      "frederikse_requested": "mean",
+      "frederikse_canonical": "mean"
+    },
+    {
+      "index": 54,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "jpl_ddk5",
+      "mode": "trend",
+      "lia": "synthetic-on",
+      "frederikse_requested": "max",
+      "frederikse_canonical": "upper"
+    },
+    {
+      "index": 55,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "itsg_ddk5",
+      "mode": "trend",
+      "lia": "off",
+      "frederikse_requested": "min",
+      "frederikse_canonical": "lower"
+    },
+    {
+      "index": 56,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "itsg_ddk5",
+      "mode": "trend",
+      "lia": "off",
+      "frederikse_requested": "mean",
+      "frederikse_canonical": "mean"
+    },
+    {
+      "index": 57,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "itsg_ddk5",
+      "mode": "trend",
+      "lia": "off",
+      "frederikse_requested": "max",
+      "frederikse_canonical": "upper"
+    },
+    {
+      "index": 58,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "itsg_ddk5",
+      "mode": "trend",
+      "lia": "synthetic-on",
+      "frederikse_requested": "min",
+      "frederikse_canonical": "lower"
+    },
+    {
+      "index": 59,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "itsg_ddk5",
+      "mode": "trend",
+      "lia": "synthetic-on",
+      "frederikse_requested": "mean",
+      "frederikse_canonical": "mean"
+    },
+    {
+      "index": 60,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "itsg_ddk5",
+      "mode": "trend",
+      "lia": "synthetic-on",
+      "frederikse_requested": "max",
+      "frederikse_canonical": "upper"
+    },
+    {
+      "index": 61,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "filled_mssa",
+      "mode": "trend",
+      "lia": "off",
+      "frederikse_requested": "min",
+      "frederikse_canonical": "lower"
+    },
+    {
+      "index": 62,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "filled_mssa",
+      "mode": "trend",
+      "lia": "off",
+      "frederikse_requested": "mean",
+      "frederikse_canonical": "mean"
+    },
+    {
+      "index": 63,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "filled_mssa",
+      "mode": "trend",
+      "lia": "off",
+      "frederikse_requested": "max",
+      "frederikse_canonical": "upper"
+    },
+    {
+      "index": 64,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "filled_mssa",
+      "mode": "trend",
+      "lia": "synthetic-on",
+      "frederikse_requested": "min",
+      "frederikse_canonical": "lower"
+    },
+    {
+      "index": 65,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "filled_mssa",
+      "mode": "trend",
+      "lia": "synthetic-on",
+      "frederikse_requested": "mean",
+      "frederikse_canonical": "mean"
+    },
+    {
+      "index": 66,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "filled_mssa",
+      "mode": "trend",
+      "lia": "synthetic-on",
+      "frederikse_requested": "max",
+      "frederikse_canonical": "upper"
+    },
+    {
+      "index": 67,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "filled_mssa",
+      "mode": "monthly",
+      "lia": "off",
+      "frederikse_requested": "min",
+      "frederikse_canonical": "lower"
+    },
+    {
+      "index": 68,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "filled_mssa",
+      "mode": "monthly",
+      "lia": "off",
+      "frederikse_requested": "mean",
+      "frederikse_canonical": "mean"
+    },
+    {
+      "index": 69,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "filled_mssa",
+      "mode": "monthly",
+      "lia": "off",
+      "frederikse_requested": "max",
+      "frederikse_canonical": "upper"
+    },
+    {
+      "index": 70,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "filled_mssa",
+      "mode": "monthly",
+      "lia": "synthetic-on",
+      "frederikse_requested": "min",
+      "frederikse_canonical": "lower"
+    },
+    {
+      "index": 71,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "filled_mssa",
+      "mode": "monthly",
+      "lia": "synthetic-on",
+      "frederikse_requested": "mean",
+      "frederikse_canonical": "mean"
+    },
+    {
+      "index": 72,
+      "target_id": "alna-db0cf8943ee622927e3c69f0d08928fc127812b7a1f682e11de9287835c3a263",
+      "product": "filled_mssa",
+      "mode": "monthly",
+      "lia": "synthetic-on",
+      "frederikse_requested": "max",
+      "frederikse_canonical": "upper"
+    }
+  ],
+  "rejected_mutations": [
+    {
+      "record": "alna_recipe",
+      "path": "study",
+      "value": "../escape",
+      "error_field": "study",
+      "reason": "Unsafe study name.",
+      "phase": "decode"
+    },
+    {
+      "record": "alna_recipe",
+      "path": "integration.compute_partials",
+      "value": true,
+      "error_field": "integration.compute_partials",
+      "reason": "Love-number-only mode requires false.",
+      "phase": "decode"
+    },
+    {
+      "record": "alna_recipe",
+      "path": "periods_years.1",
+      "value": [
+        1.0,
+        1.0
+      ],
+      "error_field": "periods_years.1",
+      "reason": "Periods must be strictly increasing.",
+      "phase": "decode"
+    },
+    {
+      "record": "alna_recipe",
+      "path": "rheologies.0.parameters.0.value",
+      "value": true,
+      "error_field": "rheologies.0.parameters.0.value",
+      "reason": "Boolean is not a number.",
+      "phase": "decode"
+    },
+    {
+      "record": "load_recipe",
+      "path": "product_modes.0.mode",
+      "value": "monthly",
+      "error_field": "product_modes.0",
+      "reason": "Only M-SSA supports monthly mode.",
+      "phase": "decode"
+    },
+    {
+      "record": "load_recipe",
+      "path": "frederikse",
+      "value": [
+        "min",
+        "lower"
+      ],
+      "error_field": "frederikse",
+      "reason": "Aliases collide.",
+      "phase": "decode"
+    },
+    {
+      "record": "load_recipe",
+      "path": "lia.1.start_year",
+      "value": null,
+      "error_field": "lia.1.start_year",
+      "reason": "Enabled LIA requires dates.",
+      "phase": "decode"
+    },
+    {
+      "record": "load_recipe",
+      "path": "lia.0.amplitude_mm",
+      "value": 1.0,
+      "error_field": "lia.0.amplitude_mm",
+      "reason": "Disabled LIA must have zero amplitude.",
+      "phase": "decode"
+    },
+    {
+      "record": "load_recipe",
+      "path": "target_ids",
+      "value": [
+        "alna-missing"
+      ],
+      "error_field": "target_ids",
+      "reason": "Requested rheology absent.",
+      "phase": "verify"
+    },
+    {
+      "record": "collection",
+      "path": "complete",
+      "value": false,
+      "error_field": "complete",
+      "reason": "Collection is incomplete; dependency pending.",
+      "phase": "verify"
+    },
+    {
+      "record": "completion",
+      "path": "elastic_reference_id",
+      "value": "alna-missing",
+      "error_field": "elastic_reference_id",
+      "reason": "Explicit compatible reference missing.",
+      "phase": "verify"
+    },
+    {
+      "record": "completion",
+      "path": "model.path",
+      "value": "../escape.json",
+      "error_field": "model.path",
+      "reason": "Owned path escapes collection.",
+      "phase": "decode"
+    },
+    {
+      "record": "coverage",
+      "path": "input.sample_count",
+      "value": 2,
+      "error_field": "input.sample_count",
+      "reason": "Require odd N >= 3.",
+      "phase": "decode"
+    },
+    {
+      "record": "execution_parallel",
+      "path": "workers",
+      "value": 0,
+      "error_field": "workers",
+      "reason": "Workers must be positive.",
+      "phase": "decode"
+    },
+    {
+      "record": "execution_serial",
+      "path": "batches.frequency_width",
+      "value": 0,
+      "error_field": "batches.frequency_width",
+      "reason": "Width must be positive.",
+      "phase": "decode"
+    }
+  ],
+  "rejected_raw_json": [
+    {
+      "text": "{\"schema\":\"study.execution/v1\",\"workers\":1,\"workers\":2}",
+      "reason": "Duplicate keys."
+    },
+    {
+      "text": "{\"value\":NaN}",
+      "reason": "Nonfinite JSON number."
+    }
+  ],
+  "runtime_rejections": [
+    "changed response SHA256",
+    "response sample count does not match periods",
+    "available periods fail requested coverage",
+    "elastic structure hash mismatch",
+    "missing producer correction evidence",
+    "monthly join bracket absent",
+    "different pinned runtime identity",
+    "task lock held on another node",
+    "collection omits a prepared requested task"
+  ]
+}

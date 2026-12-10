@@ -1,0 +1,19 @@
+{
+  "studies": {
+    "full": {
+      "alna": "{common_data}/data/scripts/alna/solid_earth_numerical_models/SET_ALNA_STUDY",
+      "sweeps": "{common_data}/data/scripts/load_models/studies/SET_FULL_STUDY"
+    }
+  },
+  "references": {
+    "reference": {
+      "study": "{common_data}/data/scripts/load_models/studies/SET_MONTHLY_REFERENCE"
+    }
+  },
+  "centres": {
+    "CSR": "{common_data}/data/scripts/pygfotoolbox/GRACE(-FO)/pipeline_validation/SET_DDK5_RUN/CSR_DDK5.nc",
+    "JPL": "{common_data}/data/scripts/pygfotoolbox/GRACE(-FO)/pipeline_validation/SET_DDK5_RUN/JPL_DDK5.nc",
+    "GFZ": "{common_data}/data/scripts/pygfotoolbox/GRACE(-FO)/pipeline_validation/SET_DDK5_RUN/GFZ_DDK5.nc",
+    "MSSA": "{common_data}/data/scripts/pygfotoolbox/GRACE(-FO)/pipeline_validation/SET_MSSA_RUN/ENSEMBLE_MSSA.nc"
+  }
+}

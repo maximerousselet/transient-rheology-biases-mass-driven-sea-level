@@ -1,0 +1,17 @@
+{
+  "schema": "study.execution/v1",
+  "backend": "parallel",
+  "workers": 2,
+  "max_running": null,
+  "account": null,
+  "partition": null,
+  "walltime": null,
+  "memory": null,
+  "cpus_per_task": 1,
+  "python_module": null,
+  "dry_run": false,
+  "export_script": null,
+  "wait": true,
+  "measure_resources": true,
+  "batches": null
+}

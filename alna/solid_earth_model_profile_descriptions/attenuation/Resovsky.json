@@ -1,0 +1,52 @@
+{
+    "layer_names": [
+        "LOWER MANTLE 1",
+        "LOWER MANTLE 2",
+        "LOWER MANTLE 3",
+        "MANTLE-TRANSITION-ZONE-1",
+        "MANTLE-TRANSITION-ZONE-2",
+        "MANTLE-LVZ",
+        "MANTLE-LID",
+        "CRUST"
+    ],
+    "r_limits": [
+        3480000.0,
+        4370000.0,
+        5165000.0,
+        5701000.0,
+        5968000.0,
+        6151000.0,
+        6291000.0,
+        6346600.0,
+        6371000.0
+    ],
+    "optional_crust_values": null,
+    "polynomials": {
+        "Q_\\mu": [
+            [
+                302
+            ],
+            [
+                359
+            ],
+            [
+                334
+            ],
+            [
+                185
+            ],
+            [
+                168
+            ],
+            [
+                62
+            ],
+            [
+                600
+            ],
+            [
+                600
+            ]
+        ]
+    }
+}

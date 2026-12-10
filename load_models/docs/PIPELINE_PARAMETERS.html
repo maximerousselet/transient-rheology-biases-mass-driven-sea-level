@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Load pipeline parameter comparison</title>
+<style>
+:root {color-scheme: light; font: 16px/1.5 system-ui, sans-serif; color: #182735;
+ background: #f6f8fa;}
+* {box-sizing: border-box;}
+body {margin: 0; padding: 32px;}
+main {max-width: 1720px; margin: auto;}
+h1 {font-size: 2rem; margin: 0 0 8px;}
+h2 {font-size: 1.25rem; margin: 0 0 16px;}
+p {max-width: 105ch;}
+.status {color: #694400; background: #fff3cd; padding: 12px 16px;}
+.layout {display: grid; grid-template-columns: minmax(0, 3fr) minmax(280px, 1fr);
+ gap: 32px; align-items: start;}
+table {width: 100%; border-collapse: collapse; background: white; table-layout: fixed;}
+caption {text-align: left; font-size: 1.25rem; font-weight: 700; margin: 0 0 16px;}
+th, td {text-align: left; vertical-align: top; padding: 12px; border-bottom: 1px solid #d9e1e8;
+ overflow-wrap: anywhere;}
+thead th {background: #203d50; color: white;}
+thead th:first-child {width: 25%;}
+tbody th {font-weight: 600;}
+tbody tr:nth-child(even) {background: #edf3f6;}
+aside {background: white; padding: 20px;}
+dl {margin: 0;}
+dl div {padding: 8px 0; border-bottom: 1px solid #e4e9ed; break-inside: avoid;}
+dt {font-weight: 600;}
+dd {margin: 2px 0 0;}
+.notes {margin-top: 28px;}
+a {color: #175a83;}
+@media(max-width: 1100px) {.layout {grid-template-columns: 1fr;} dl {columns: 2; column-gap: 32px;}}
+@media(max-width: 650px) {
+ body {padding: 16px;} h1 {font-size: 1.5rem;} dl {columns: 1;}
+ table, tbody, tr, th, td {display: block; width: 100%;} thead {display: none;}
+ tbody tr {margin-bottom: 16px;} tbody th {background: #203d50; color: white;}
+ td::before {content: attr(data-study) ': '; font-weight: 700;}
+}
+@page {size: A3 landscape; margin: 12mm;}
+@media print {
+ :root {font-size: 10pt; background: white;} body {padding: 0;}
+ .layout {display: grid; grid-template-columns: minmax(0, 3fr) minmax(240px, 1fr); gap: 20px;}
+ th, td {padding: 6px 8px;} tr {break-inside: avoid;} thead {display: table-header-group;}
+ aside {padding: 0;} dl {columns: 1;} a {color: inherit;}
+}
+</style>
+</head>
+<body><main>
+<h1>Load pipeline parameter comparison</h1>
+<p>Approved study choices · 26 November 2026</p>
+<p class="status"><strong>Implemented defaults:</strong> these choices apply to newly generated designs.
+Existing pinned studies retain their original selections; regenerate explicitly to adopt these defaults.</p>
+<p>The product catalogue contains six choices: CSR, JPL, GFZ, ITSG, filled MSSA, and the artificial
+uniform continental load. Each study selects the subset shown below.</p>
+<div class="layout"><section>
+<table><caption>Parameters that differ between studies</caption>
+<thead><tr><th scope="col">Parameter</th><th scope="col">Test</th>
+<th scope="col">Intermediate</th><th scope="col">Full</th><th scope="col">Reference</th>
+</tr></thead><tbody>
+<tr><th scope="row">GRACE products</th><td data-study="Test">CSR, JPL</td><td data-study="Intermediate">CSR, Uniform</td><td data-study="Full">CSR, JPL, GFZ, MSSA, Uniform</td><td data-study="Reference">Filled MSSA</td></tr>
+<tr><th scope="row">Frederikse scenario</th><td data-study="Test">Min, mean, max</td><td data-study="Intermediate">Min, mean, max</td><td data-study="Full">Min, mean, max</td><td data-study="Reference">Mean</td></tr>
+<tr><th scope="row">LIA selection</th><td data-study="Test">Off, on</td><td data-study="Intermediate">Off, on</td><td data-study="Full">Off, on</td><td data-study="Reference">Off</td></tr>
+<tr><th scope="row">Attenuation profiles</th><td data-study="Test">A2</td><td data-study="Intermediate">A2</td><td data-study="Full">A2</td><td data-study="Reference">PREM</td></tr>
+<tr><th scope="row">Viscosity profiles</th><td data-study="Test">V2</td><td data-study="Intermediate">V2</td><td data-study="Full">V3</td><td data-study="Reference">VM7</td></tr>
+<tr><th scope="row">Asthenosphere η (Pa s)</th><td data-study="Test">Native, 3e19</td><td data-study="Intermediate">Native, 3e19</td><td data-study="Full">Native, 1e19, 3e19</td><td data-study="Reference">3e19</td></tr>
+<tr><th scope="row">Component families</th><td data-study="Test">E, VT</td><td data-study="Intermediate">E, V, T, VT</td><td data-study="Full">E, V, T, VT</td><td data-study="Reference">VT + E control</td></tr>
+<tr><th scope="row">Uniform transient packet</th><td data-study="Test">Yes</td><td data-study="Intermediate">No</td><td data-study="Full">No</td><td data-study="Reference">No</td></tr>
+<tr><th scope="row">Uniform α, Δ</th><td data-study="Test">0.15, 12</td><td data-study="Intermediate">—</td><td data-study="Full">—</td><td data-study="Reference">—</td></tr>
+<tr><th scope="row">Two-layer transient packets</th><td data-study="Test">No</td><td data-study="Intermediate">Yes</td><td data-study="Full">Yes</td><td data-study="Reference">One fixed model</td></tr>
+<tr><th scope="row">Asthenosphere α</th><td data-study="Test">—</td><td data-study="Intermediate">0.10, 0.15</td><td data-study="Full">0.10, 0.15</td><td data-study="Reference">0.13</td></tr>
+<tr><th scope="row">Asthenosphere Δ</th><td data-study="Test">—</td><td data-study="Intermediate">3.4, 15</td><td data-study="Full">3.4, 5, 15</td><td data-study="Reference">5</td></tr>
+<tr><th scope="row">Mantle α below asthenosphere</th><td data-study="Test">—</td><td data-study="Intermediate">0.12, 0.14</td><td data-study="Full">0.12, 0.14</td><td data-study="Reference">0.13</td></tr>
+<tr><th scope="row">Prescribed mantle τₕ (years)</th><td data-study="Test">Off</td><td data-study="Intermediate">100,000</td><td data-study="Full">100,000</td><td data-study="Reference">100,000</td></tr>
+<tr><th scope="row">Maximum load degree</th><td data-study="Test">8</td><td data-study="Intermediate">96</td><td data-study="Full">96</td><td data-study="Reference">96</td></tr>
+<tr><th scope="row">Integrated ALNA degrees</th><td data-study="Test">Every degree 1–8</td><td data-study="Intermediate">Sparse to 96</td><td data-study="Full">Sparse to 96</td><td data-study="Reference">Sparse to 96</td></tr>
+<tr><th scope="row">ALNA periods per degree</th><td data-study="Test">10</td><td data-study="Intermediate">40</td><td data-study="Full">40</td><td data-study="Reference">40</td></tr>
+<tr><th scope="row">Geographic grid</th><td data-study="Test">20°, 9×18</td><td data-study="Intermediate">Native, 1°</td><td data-study="Full">Native, 1°</td><td data-study="Reference">Native, 1°</td></tr>
+<tr><th scope="row">Default saved products</th><td data-study="Test">Full compact</td><td data-study="Intermediate">Scalars only</td><td data-study="Full">Scalars only</td><td data-study="Reference">Full compact</td></tr>
+<tr><th scope="row">Optional trial diagnostics</th><td data-study="Test">Off</td><td data-study="Intermediate">Off</td><td data-study="Full">Off</td><td data-study="Reference">On</td></tr>
+</tbody></table>
+<div class="notes"><h2>Profiles and interpretation</h2>
+<ul>
+<li><strong>A2:</strong> PREM and Resovsky.</li>
+<li><strong>V2:</strong> VM7 and Caron. <strong>V3:</strong> VM7, Lau and Caron.</li>
+<li><strong>E:</strong> elastic; <strong>V:</strong> viscous only; <strong>T:</strong> transient only;
+<strong>VT:</strong> combined viscous/transient.</li>
+<li><strong>Uniform product:</strong> artificial uniform continental observations derived from
+pinned CSR DDK5. This is distinct from a uniform transient rheology packet.</li>
+<li>Centre and uniform products use DDK5. Filled MSSA uses DDK7 as an approximation of its
+observation operator.</li>
+<li>The regional α and Δ rows apply to two-layer packets. Test retains its uniform α = 0.15,
+Δ = 12 packet in both mantle regions. Positive prescribed mantle τₕ takes priority over Δ.</li>
+<li>Active axes form Cartesian products within each component family; inactive parameters add
+no cases. The reference has one fixed VT model and its elastic control.</li>
+<li>Test checks execution at reduced resolution. A reference run at test resolution retains the
+reference physical parameters while reducing degree and period sampling.</li>
+</ul>
+<h2>Execution and scientific context</h2>
+<p>Normalization freezes selection masks in trial one. Ocean means use the common buffered domain
+without the trend threshold. Scalar exports retain nine trend products over both reporting
+intervals with float64 accumulation.</p>
+<p>Reference diagnostics may be disabled. Explicit MSSA monthly mode uses a 2,629,800 s timestep;
+this override is not a sweep axis.</p>
+<p>Layer boundaries and remaining radial coefficients stay in the shipped profiles. GRACE EWH
+radius, densities and conversion response are producer-pinned. Existing saved designs and numerical
+results retain their original identities and assumptions.</p>
+<p><a href="../../README.md#load-studies">Configuration ownership and runbook</a>
+· <a href="../../alna/alna/load_study_design.py">ALNA study axes</a>
+· <a href="../load_models/workflow_inputs.py">LIA construction</a></p>
+</div></section>
+<aside aria-labelledby="shared-title"><h2 id="shared-title">Identical in every study</h2>
+<dl>
+<div><dt>Output mode</dt><dd>Trend</dd></div>
+<div><dt>History interval method</dt><dd>Percentile</dd></div>
+<div><dt>Elastic structure</dt><dd>PREM</dd></div>
+<div><dt>Physical τ₀ default</dt><dd>1 s</dd></div>
+<div><dt>Lithosphere α, Δ</dt><dd>1, 0</dd></div>
+<div><dt>Reciprocal lower time (s⁻¹)</dt><dd>0.000309</dd></div>
+<div><dt>ALNA period range (years)</dt><dd>0.01–10,000</dd></div>
+<div><dt>Period spacing</dt><dd>Logarithmic</dd></div>
+<div><dt>Trend samples/Julian year</dt><dd>3</dd></div>
+<div><dt>Trend timestep (s)</dt><dd>10,519,200</dd></div>
+<div><dt>Physical plateau start</dt><dd>Year −500</dd></div>
+<div><dt>Closure bridge duration</dt><dd>50 years</dd></div>
+<div><dt>Pole prehistory</dt><dd>Hold first anomaly</dd></div>
+<div><dt>C01 continuation</dt><dd>Anchored 2003–2020 fit</dd></div>
+<div><dt>Historical fit interval</dt><dd>[1900, 2003)</dd></div>
+<div><dt>Contemporary fit interval</dt><dd>[2003, 2023)</dd></div>
+<div><dt>Scientific coastal buffer</dt><dd>EPSG:3857, 300,000 m</dd></div>
+<div><dt>Trend selection threshold</dt><dd>12 mm/year</dd></div>
+<div><dt>Relative conditioning budget</dt><dd>0.01</dd></div>
+<div><dt>Initial normalization</dt><dd>1</dd></div>
+<div><dt>Normalization tolerance</dt><dd>0.001 mm/year</dd></div>
+<div><dt>Maximum trials</dt><dd>3</dd></div>
+<div><dt>Stagnation trial setting</dt><dd>5</dd></div>
+<div><dt>Spatial harmonic convention</dt><dd>Real 4π, east longitude</dd></div>
+<div><dt>Condon–Shortley phase</dt><dd>Off</dd></div>
+<div><dt>Spatial mass convention</dt><dd>Preserve</dd></div>
+<div><dt>ALNA degree-one frame</dt><dd>Isomorphic, k₁=0</dd></div>
+<div><dt>Payload precision</dt><dd>float32/complex64</dd></div>
+<div><dt>Radius unit (m)</dt><dd>6,371,000</dd></div>
+<div><dt>Optional crust overrides</dt><dd>Off</dd></div>
+<div><dt>Dynamic structure term</dt><dd>Off</dd></div>
+<div><dt>Explicit ICB/CMB layer index</dt><dd>Unset</dd></div>
+<div><dt>Minimal integration radius (m)</dt><dd>1,000</dd></div>
+<div><dt>High-degree radius sensitivity</dt><dd>0.0001</dd></div>
+<div><dt>Minimum layer radius factor</dt><dd>1</dd></div>
+<div><dt>Integration absolute tolerance</dt><dd>1e-12</dd></div>
+<div><dt>Integration relative tolerance</dt><dd>1e-8</dd></div>
+<div><dt>Tides / parameter derivatives</dt><dd>Off / off</dd></div>
+<div><dt>Harmonic/frequency/time batch</dt><dd>256/512/64</dd></div>
+</dl></aside></div></main></body></html>

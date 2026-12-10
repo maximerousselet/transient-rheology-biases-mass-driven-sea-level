@@ -1,0 +1,8 @@
+{
+  "interval": 1.0,
+  "workers": 4,
+  "pipeline": "ddk5",
+  "months": null,
+  "output": null,
+  "without_gia": false
+}

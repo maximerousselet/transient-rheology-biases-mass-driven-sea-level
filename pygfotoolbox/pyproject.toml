@@ -1,0 +1,69 @@
+[build-system]
+requires = ["setuptools >= 61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+requires-python = ">= 3.10.12"
+name = "pyGFOToolbox"
+description = "Python library for GRACE/-FO data processing"
+authors = [
+    {email="gauer@ipgp.fr", name="Louis-Marie Gauer"},
+]
+readme = {file = "README.md", content-type = "text/markdown"}
+license = {file = "LICENSE"}
+dynamic = ["dependencies", "version"]
+
+[project.optional-dependencies]
+gmt = ["pygmt"]
+
+[tool.setuptools]
+include-package-data = false
+package-dir = {"" = "."}
+platforms = ["Any"]
+license-files = ["LICENSE"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["pyGFOToolbox", "pyGFOToolbox.*"]
+namespaces = false
+
+[tool.setuptools.dynamic]
+dependencies = {file = ["requirements.txt"]}
+version = {file = "pyGFOToolbox/VERSION"}
+
+[tool.setuptools.package-data]
+"pyGFOToolbox" = ["VERSION", "resources.tsv", "resource_archive.tsv", "source_resources.tsv", "data/**/*", "**/*.ini"]
+
+[tool.pytest.ini_options]
+addopts = "--color=yes"
+[tool.workspace.tests.mandatory]
+# MSSA restart: include focused interruption tests; see MSSA_RESTART.md.
+files = ["tests/test_mssa_restart.py", "tests/test_GRACE_SH_file.py", "tests/test_GRACE_collection_SH.py", "tests/test_data_paths.py", "tests/test_download_inputs.py"]
+
+[tool.workspace.tests.scientific]
+files = [
+    "tests/test_gia_correction.py",
+    "tests/test_gia_scientific.py",
+    "tests/test_gia_harmonics_scientific.py",
+    "tests/test_pipeline_native_scientific.py",
+    "tests/test_pipeline_scientific.py",
+]
+
+[tool.workspace.tests.figures]
+files = []
+
+[tool.workspace.checks]
+# Upstream scientific source retains its own conventions; check workspace integration code here.
+import_name = "pyGFOToolbox"
+static_files = [
+    "pyGFOToolbox/config.py",
+    "pyGFOToolbox/gmt_support.py",
+    "pyGFOToolbox/resources.py",
+    "pyGFOToolbox/download_inputs.py",
+    "tests/test_download_inputs.py",
+    "tests/test_data_paths.py",
+    "conftest.py",
+]
+
+[tool.workspace.validation]
+requires = []
